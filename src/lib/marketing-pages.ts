@@ -671,57 +671,95 @@ export const marketingPages: MarketingPage[] = [
     content: {
       en: {
         title: "Ecommerce Platform for Egypt",
+        seoTitle: "Ecommerce Website Builder & Platform in Egypt | QwickSite",
         eyebrow: "Build and operate an Egyptian online store",
         description:
-          "QwickSite is an ecommerce platform for Egypt that connects storefront creation with products, checkout, orders, and regional business workflows.",
+          "QwickSite is an ecommerce website builder and platform for Egypt that connects storefront creation with products, checkout, orders, and regional business workflows.",
         introduction:
-          "An ecommerce platform should help a team publish the store customers see and manage the work that happens after an order is placed.",
+          "An ecommerce platform should do more than build a website in Egypt — it should help a team publish the store customers see and manage the work that happens after an order is placed. QwickSite combines the website builder and the operating platform in one product.",
         sections: [
           {
             title: "Create a storefront that explains the offer",
             paragraphs: [
-              "Use editable product holders, content sections, navigation, media, FAQs, and contact actions to make products understandable on mobile and desktop.",
+              "Use editable product holders, content sections, navigation, media, FAQs, and contact actions to make products understandable on mobile and desktop — the same website builder Egyptian businesses use to launch fast.",
             ],
           },
           {
             title: "Manage the commerce flow",
             paragraphs: [
-              "QwickSite connects products, categories, discounts, checkout, orders, shipping configuration, and integrations in the broader platform.",
+              "QwickSite connects products, categories, discounts, checkout, orders, shipping configuration, and integrations in the broader platform, so the store runs as one system rather than a set of disconnected plugins.",
             ],
           },
           {
             title: "Adapt to Egyptian customers",
             paragraphs: [
-              "Use Arabic and English content, WhatsApp contact, region-aware pricing presentation, and supported delivery or payment workflows appropriate to the business.",
+              "Use Arabic and English content, WhatsApp contact, region-aware pricing presentation, and supported delivery or payment workflows — including cash on delivery — appropriate to the business.",
             ],
+          },
+          {
+            title: "Start free and scale the platform",
+            paragraphs: [
+              "Begin on the free plan with no credit card, validate the store with real orders, and upgrade for a custom domain, advanced features, and higher limits as the Egyptian business grows. Paid plans include a 14-day money-back guarantee.",
+            ],
+          },
+        ],
+        faqs: [
+          {
+            question: "Is QwickSite an ecommerce website builder or a platform?",
+            answer:
+              "Both. QwickSite is an ecommerce website builder for creating the storefront and a platform for running products, checkout, orders, shipping, and integrations after launch — all in one product for businesses in Egypt.",
+          },
+          {
+            question: "Can I start an Egyptian online store for free?",
+            answer:
+              "Yes. QwickSite has a free plan with no credit card required, and paid plans add a custom domain and advanced features with a 14-day money-back guarantee.",
           },
         ],
       },
       ar: {
         title: "منصة تجارة إلكترونية لمصر",
+        seoTitle: "منشئ مواقع ومنصة تجارة إلكترونية في مصر | QwickSite",
         eyebrow: "أنشئ وشغّل متجراً إلكترونياً مصرياً",
         description:
-          "QwickSite منصة تجارة إلكترونية لمصر تربط إنشاء واجهة المتجر بالمنتجات وإتمام الطلب وإدارة الطلبات وسير العمل الإقليمي.",
+          "QwickSite منشئ مواقع ومنصة تجارة إلكترونية لمصر تربط إنشاء واجهة المتجر بالمنتجات وإتمام الطلب وإدارة الطلبات وسير العمل الإقليمي.",
         introduction:
-          "يجب أن تساعد منصة التجارة الفريق على نشر المتجر الذي يراه العملاء وإدارة العمل الذي يبدأ بعد تسجيل الطلب.",
+          "يجب أن تقدم منصة التجارة أكثر من بناء موقع في مصر — فعليها مساعدة الفريق على نشر المتجر الذي يراه العملاء وإدارة العمل الذي يبدأ بعد تسجيل الطلب. يجمع QwickSite بين منشئ المواقع ومنصة التشغيل في منتج واحد.",
         sections: [
           {
             title: "أنشئ واجهة تشرح العرض",
             paragraphs: [
-              "استخدم حاويات المنتجات والأقسام والتنقل والوسائط والأسئلة الشائعة وإجراءات التواصل لتوضيح المنتجات على الجوال والكمبيوتر.",
+              "استخدم حاويات المنتجات والأقسام والتنقل والوسائط والأسئلة الشائعة وإجراءات التواصل لتوضيح المنتجات على الجوال والكمبيوتر — منشئ المواقع نفسه الذي تستخدمه الأنشطة المصرية للإطلاق السريع.",
             ],
           },
           {
             title: "أدر مسار التجارة",
             paragraphs: [
-              "يربط QwickSite المنتجات والفئات والخصومات وإتمام الشراء والطلبات وإعدادات الشحن والتكاملات داخل المنصة الأوسع.",
+              "يربط QwickSite المنتجات والفئات والخصومات وإتمام الشراء والطلبات وإعدادات الشحن والتكاملات داخل المنصة الأوسع، ليعمل المتجر كنظام واحد بدلاً من إضافات منفصلة.",
             ],
           },
           {
             title: "تكيف مع العميل المصري",
             paragraphs: [
-              "استخدم المحتوى العربي والإنجليزي والتواصل عبر واتساب وعرض الأسعار حسب المنطقة وسير الدفع أو التوصيل الذي يدعمه النشاط.",
+              "استخدم المحتوى العربي والإنجليزي والتواصل عبر واتساب وعرض الأسعار حسب المنطقة وسير الدفع أو التوصيل الذي يدعمه النشاط — بما في ذلك الدفع عند الاستلام.",
             ],
+          },
+          {
+            title: "ابدأ مجاناً ووسّع المنصة",
+            paragraphs: [
+              "ابدأ على الخطة المجانية بدون بطاقة ائتمان، وتحقق من المتجر عبر طلبات حقيقية، ثم رقِّ للحصول على نطاق مخصص ومزايا متقدمة وحدود أعلى مع نمو النشاط المصري. والخطط المدفوعة تشمل ضمان استرداد خلال 14 يوماً.",
+            ],
+          },
+        ],
+        faqs: [
+          {
+            question: "هل QwickSite منشئ مواقع أم منصة تجارة إلكترونية؟",
+            answer:
+              "كلاهما. QwickSite منشئ مواقع لإنشاء واجهة المتجر ومنصة لإدارة المنتجات وإتمام الشراء والطلبات والشحن والتكاملات بعد الإطلاق — في منتج واحد للأنشطة في مصر.",
+          },
+          {
+            question: "هل يمكنني بدء متجر إلكتروني مصري مجاناً؟",
+            answer:
+              "نعم. يوفر QwickSite خطة مجانية بدون بطاقة ائتمان، وتضيف الخطط المدفوعة نطاقاً مخصصاً ومزايا متقدمة مع ضمان استرداد خلال 14 يوماً.",
           },
         ],
       },
@@ -802,24 +840,30 @@ export const marketingPages: MarketingPage[] = [
         description:
           "Use QwickSite as an Arabic website builder for RTL business pages, bilingual content, and responsive online stores.",
         introduction:
-          "An Arabic website needs more than translated sentences. Direction, spacing, navigation, controls, typography, and customer actions must work naturally from right to left.",
+          "An Arabic website builder needs to do more than translate sentences. Direction, spacing, navigation, controls, typography, and customer actions must work naturally from right to left. QwickSite is an Arabic website builder that handles RTL end to end, so your pages feel native to Arabic-speaking customers.",
         sections: [
           {
             title: "Arabic RTL throughout the page",
             paragraphs: [
-              "QwickSite applies Arabic language and direction to the localized experience while preserving responsive layout behavior across devices.",
+              "QwickSite applies Arabic language and direction to the localized experience while preserving responsive layout behavior across devices, so text, spacing, icons, and controls all flow correctly from right to left.",
             ],
           },
           {
             title: "Manage bilingual content",
             paragraphs: [
-              "Keep Arabic and English versions connected with locale-aware navigation, canonical URLs, and language alternates instead of mixing both audiences into one page.",
+              "Keep Arabic and English versions connected with locale-aware navigation, canonical URLs, and language alternates instead of mixing both audiences into one page — the right setup for serving customers across the Arab world.",
             ],
           },
           {
-            title: "Build websites and stores",
+            title: "Build websites and online stores",
             paragraphs: [
-              "Use the same Arabic website builder for service pages, portfolios, product pages, FAQs, forms, contact sections, and storefront experiences.",
+              "Use the same Arabic website builder for service pages, portfolios, product pages, FAQs, forms, contact sections, and full storefront experiences with products, checkout, and orders.",
+            ],
+          },
+          {
+            title: "Start free and launch quickly",
+            paragraphs: [
+              "Begin on the free plan with no credit card, build your Arabic website in minutes rather than days, and upgrade for a custom domain and advanced features when you are ready. Paid plans include a 14-day money-back guarantee.",
             ],
           },
         ],
@@ -843,24 +887,30 @@ export const marketingPages: MarketingPage[] = [
         description:
           "استخدم QwickSite كمنشئ مواقع عربية لصفحات الأعمال باتجاه RTL والمحتوى ثنائي اللغة والمتاجر المتجاوبة.",
         introduction:
-          "يحتاج الموقع العربي إلى أكثر من جمل مترجمة. يجب أن يعمل الاتجاه والمسافات والتنقل وعناصر التحكم والخطوط وإجراءات العميل بصورة طبيعية من اليمين إلى اليسار.",
+          "يحتاج منشئ المواقع العربية إلى أكثر من ترجمة الجمل. يجب أن يعمل الاتجاه والمسافات والتنقل وعناصر التحكم والخطوط وإجراءات العميل بصورة طبيعية من اليمين إلى اليسار. QwickSite منشئ مواقع عربية يتعامل مع اتجاه RTL من البداية إلى النهاية، لتبدو صفحاتك أصيلة للعملاء الناطقين بالعربية.",
         sections: [
           {
             title: "اتجاه RTL في كامل الصفحة",
             paragraphs: [
-              "يطبق QwickSite لغة العربية واتجاهها على التجربة المحلية مع الحفاظ على تجاوب التصميم عبر الأجهزة.",
+              "يطبق QwickSite لغة العربية واتجاهها على التجربة المحلية مع الحفاظ على تجاوب التصميم عبر الأجهزة، لينساب النص والمسافات والأيقونات وعناصر التحكم بشكل صحيح من اليمين إلى اليسار.",
             ],
           },
           {
             title: "إدارة المحتوى ثنائي اللغة",
             paragraphs: [
-              "حافظ على ارتباط نسختي العربية والإنجليزية عبر تنقل واعٍ باللغة وروابط أساسية وبدائل لغوية بدلاً من خلط الجمهورين في صفحة واحدة.",
+              "حافظ على ارتباط نسختي العربية والإنجليزية عبر تنقل واعٍ باللغة وروابط أساسية وبدائل لغوية بدلاً من خلط الجمهورين في صفحة واحدة — الإعداد الصحيح لخدمة العملاء في أنحاء العالم العربي.",
             ],
           },
           {
-            title: "أنشئ مواقع ومتاجر",
+            title: "أنشئ مواقع ومتاجر إلكترونية",
             paragraphs: [
-              "استخدم منشئ المواقع العربية نفسه لصفحات الخدمات والأعمال والمنتجات والأسئلة الشائعة والنماذج والتواصل وتجارب المتجر.",
+              "استخدم منشئ المواقع العربية نفسه لصفحات الخدمات والأعمال والمنتجات والأسئلة الشائعة والنماذج والتواصل وتجارب المتجر الكاملة بالمنتجات وإتمام الشراء والطلبات.",
+            ],
+          },
+          {
+            title: "ابدأ مجاناً وأطلق بسرعة",
+            paragraphs: [
+              "ابدأ على الخطة المجانية بدون بطاقة ائتمان، وابنِ موقعك العربي في دقائق بدلاً من أيام، ثم رقِّ للحصول على نطاق مخصص ومزايا متقدمة عند الاستعداد. والخطط المدفوعة تشمل ضمان استرداد خلال 14 يوماً.",
             ],
           },
         ],
@@ -1285,58 +1335,142 @@ export const marketingPages: MarketingPage[] = [
     relatedSlugs: ["ecommerce-platform-egypt", "ai-store-builder", "arabic-website-builder"],
     content: {
       en: {
-        title: "Online Store Builder for Egypt",
-        eyebrow: "Launch a store for Egyptian customers",
+        title: "Ecommerce Website Builder in Egypt",
+        seoTitle: "Ecommerce Website Builder in Egypt (Free Plan) | QwickSite",
+        eyebrow: "Launch an online store for Egyptian customers",
         description:
-          "Use QwickSite as an online store builder for Egypt with editable storefronts, Arabic and English content, products, checkout, and orders.",
+          "QwickSite is an ecommerce website builder in Egypt. Create a free online store with editable storefronts, Arabic and English content, products, checkout, and order management.",
         introduction:
-          "An Egyptian online store needs a clear mobile storefront and an operating workflow that matches how the business communicates, fulfills orders, and supports customers.",
+          "Looking for an ecommerce website builder in Egypt? QwickSite lets you build an online store, publish it on a custom domain, and run the full workflow behind each order — with Arabic and English storefronts built for Egyptian customers.",
         sections: [
+          {
+            title: "Why QwickSite is a leading website builder in Egypt",
+            paragraphs: [
+              "QwickSite is a website builder in Egypt made for selling, not just publishing pages. You get a storefront, a product catalog, checkout, and order operations in one place, instead of stitching a theme, a cart, and a payment plugin together.",
+            ],
+            bullets: [
+              "Drag-and-edit storefront with no code",
+              "Arabic (RTL) and English in the same store",
+              "Products, categories, discounts, and checkout included",
+              "Custom domain, SEO settings, and analytics built in",
+            ],
+          },
           {
             title: "Build the customer-facing store",
             paragraphs: [
-              "Create product pages, categories, promotional sections, FAQs, policies, contact actions, and a responsive path to checkout.",
+              "Create product pages, categories, promotional sections, FAQs, policies, contact actions, and a responsive path to checkout that works on the phones most Egyptian shoppers buy from.",
+            ],
+          },
+          {
+            title: "Start free, upgrade only when you grow",
+            paragraphs: [
+              "QwickSite is a free ecommerce website builder to start with: launch on the free plan with no credit card required, then move to a paid plan for a custom domain and advanced features once the store is making sales. Every paid plan is backed by a 14-day money-back guarantee.",
+            ],
+          },
+          {
+            title: "Built for selling in Egypt",
+            paragraphs: [
+              "Set up the storefront for how Egyptian businesses actually sell: cash on delivery and online payment options, local shipping configuration, WhatsApp contact, and region-aware pricing — all editable as the business changes.",
             ],
           },
           {
             title: "Operate after the launch",
             paragraphs: [
-              "Use product, order, discount, shipping, integration, domain, SEO, and analytics capabilities as the store grows.",
+              "Use product, order, discount, shipping, integration, domain, SEO, and analytics capabilities as the store grows, so the same ecommerce website builder keeps running the business after opening day.",
             ],
           },
           {
             title: "Serve Arabic and English audiences",
             paragraphs: [
-              "Publish localized content with Arabic RTL and English layouts, and verify the payment and delivery options supported for the exact Egyptian business.",
+              "Publish localized content with Arabic RTL and English layouts, connected by language-aware navigation and canonical URLs, and verify the payment and delivery options supported for the exact Egyptian business.",
             ],
+          },
+        ],
+        faqs: [
+          {
+            question: "Is there a free ecommerce website builder in Egypt?",
+            answer:
+              "Yes. QwickSite has a free plan you can start with to build an online store in Egypt with no credit card, then upgrade to a paid plan for a custom domain and advanced features when you are ready to grow.",
+          },
+          {
+            question: "Can I build an Arabic online store in Egypt with QwickSite?",
+            answer:
+              "Yes. QwickSite supports Arabic (RTL) and English storefronts in the same store, so you can sell to Egyptian customers in their language.",
+          },
+          {
+            question: "Does QwickSite support cash on delivery and local payments?",
+            answer:
+              "QwickSite supports online payment and cash-on-delivery style workflows along with local shipping configuration, so the store matches how Egyptian businesses fulfill orders.",
           },
         ],
       },
       ar: {
-        title: "منشئ متاجر إلكترونية لمصر",
-        eyebrow: "أطلق متجراً للعملاء المصريين",
+        title: "منشئ مواقع ومتاجر إلكترونية في مصر",
+        seoTitle: "منشئ مواقع ومتاجر إلكترونية في مصر (خطة مجانية) | QwickSite",
+        eyebrow: "أطلق متجراً إلكترونياً للعملاء المصريين",
         description:
-          "استخدم QwickSite كمنشئ متاجر إلكترونية لمصر بواجهات قابلة للتحرير ومحتوى عربي وإنجليزي ومنتجات وإتمام شراء وطلبات.",
+          "QwickSite منشئ مواقع ومتاجر إلكترونية في مصر. أنشئ متجراً إلكترونياً مجاناً بواجهات قابلة للتحرير ومحتوى عربي وإنجليزي ومنتجات وإتمام شراء وإدارة طلبات.",
         introduction:
-          "يحتاج المتجر المصري إلى واجهة واضحة على الجوال وسير تشغيل يناسب طريقة تواصل النشاط وتنفيذ الطلبات ودعم العملاء.",
+          "تبحث عن منشئ مواقع ومتاجر إلكترونية في مصر؟ يتيح لك QwickSite بناء متجر إلكتروني ونشره على نطاق مخصص وتشغيل كامل سير العمل خلف كل طلب — بواجهات عربية وإنجليزية مصممة للعميل المصري.",
         sections: [
+          {
+            title: "لماذا QwickSite من أفضل منشئي المواقع في مصر",
+            paragraphs: [
+              "QwickSite منشئ مواقع في مصر مصمم للبيع وليس لنشر الصفحات فقط. تحصل على واجهة متجر وكتالوج منتجات وإتمام شراء وإدارة طلبات في مكان واحد، بدلاً من دمج قالب وسلة شراء وإضافة دفع يدوياً.",
+            ],
+            bullets: [
+              "واجهة متجر بالتحرير المباشر بدون برمجة",
+              "العربية (RTL) والإنجليزية في المتجر نفسه",
+              "منتجات وفئات وخصومات وإتمام شراء مدمجة",
+              "نطاق مخصص وإعدادات SEO وتحليلات مدمجة",
+            ],
+          },
           {
             title: "ابنِ المتجر الذي يراه العميل",
             paragraphs: [
-              "أنشئ صفحات المنتجات والفئات والأقسام الترويجية والأسئلة والسياسات وإجراءات التواصل ومساراً متجاوباً إلى إتمام الشراء.",
+              "أنشئ صفحات المنتجات والفئات والأقسام الترويجية والأسئلة والسياسات وإجراءات التواصل ومساراً متجاوباً إلى إتمام الشراء يعمل على الهواتف التي يشتري منها أغلب العملاء المصريين.",
+            ],
+          },
+          {
+            title: "ابدأ مجاناً ورقِّ خطتك عند النمو فقط",
+            paragraphs: [
+              "QwickSite منشئ متاجر إلكترونية مجاني للبدء: أطلق متجرك على الخطة المجانية بدون بطاقة ائتمان، ثم انتقل إلى خطة مدفوعة للحصول على نطاق مخصص ومزايا متقدمة عندما يبدأ المتجر في البيع. وكل خطة مدفوعة مدعومة بضمان استرداد خلال 14 يوماً.",
+            ],
+          },
+          {
+            title: "مصمم للبيع في مصر",
+            paragraphs: [
+              "جهّز الواجهة بالطريقة التي يبيع بها النشاط المصري فعلاً: الدفع عند الاستلام وخيارات الدفع الإلكتروني وإعدادات الشحن المحلي والتواصل عبر واتساب وعرض الأسعار حسب المنطقة — كلها قابلة للتعديل مع تغيّر النشاط.",
             ],
           },
           {
             title: "شغّل النشاط بعد الإطلاق",
             paragraphs: [
-              "استخدم قدرات المنتجات والطلبات والخصومات والشحن والتكامل والنطاقات وSEO والتحليلات مع نمو المتجر.",
+              "استخدم قدرات المنتجات والطلبات والخصومات والشحن والتكامل والنطاقات وSEO والتحليلات مع نمو المتجر، ليستمر منشئ المتاجر نفسه في إدارة النشاط بعد يوم الافتتاح.",
             ],
           },
           {
             title: "اخدم جمهور العربية والإنجليزية",
             paragraphs: [
-              "انشر محتوى محلياً باتجاه RTL للعربية وتصميمات إنجليزية، وتحقق من خيارات الدفع والتوصيل المدعومة للنشاط المصري المحدد.",
+              "انشر محتوى محلياً باتجاه RTL للعربية وتصميمات إنجليزية مرتبطة بتنقل واعٍ باللغة وروابط أساسية، وتحقق من خيارات الدفع والتوصيل المدعومة للنشاط المصري المحدد.",
             ],
+          },
+        ],
+        faqs: [
+          {
+            question: "هل يوجد منشئ متاجر إلكترونية مجاني في مصر؟",
+            answer:
+              "نعم. يوفر QwickSite خطة مجانية تبدأ بها لبناء متجر إلكتروني في مصر بدون بطاقة ائتمان، ثم ترقّي إلى خطة مدفوعة للحصول على نطاق مخصص ومزايا متقدمة عند الاستعداد للنمو.",
+          },
+          {
+            question: "هل يمكنني بناء متجر إلكتروني عربي في مصر عبر QwickSite؟",
+            answer:
+              "نعم. يدعم QwickSite واجهات عربية (RTL) وإنجليزية في المتجر نفسه، لتبيع للعملاء المصريين بلغتهم.",
+          },
+          {
+            question: "هل يدعم QwickSite الدفع عند الاستلام والدفع المحلي؟",
+            answer:
+              "يدعم QwickSite الدفع الإلكتروني وتدفقات الدفع عند الاستلام إلى جانب إعدادات الشحن المحلي، ليتوافق المتجر مع طريقة تنفيذ الأنشطة المصرية لطلباتها.",
           },
         ],
       },
