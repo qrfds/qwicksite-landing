@@ -18,6 +18,7 @@ import {
   localizedPath,
 } from "@/lib/seo";
 import HomePage from "../_home/HomePage";
+import { getStartingPriceText, withStartingPrice } from "@/lib/public-plans";
 
 function resolveLocale(locale: string): AppLocale {
   return locale === "ar" ? "ar" : "en";
@@ -61,6 +62,7 @@ export default async function LocalizedHomePage({
   const pricing = await getTranslations("pricingPage");
   const { plans } = await getPricingPlans(pricing);
   const description = meta("description");
+  const startingPrice = await getStartingPriceText(localeKey);
 
   return (
     <>
@@ -90,7 +92,10 @@ export default async function LocalizedHomePage({
             description,
           }),
           createFaqSchema(
-            faq.raw("items") as Array<{ question: string; answer: string }>,
+            (faq.raw("items") as Array<{ question: string; answer: string }>).map((item) => ({
+              question: item.question,
+              answer: withStartingPrice(item.answer, startingPrice),
+            })),
           ),
         ]}
       />

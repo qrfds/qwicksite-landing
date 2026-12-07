@@ -70,3 +70,30 @@ export async function fetchPublicPlans(): Promise<PublicPlan[]> {
     return [];
   }
 }
+
+/**
+ * The cheapest paid plan's monthly price, read from the same live catalog as /pricing, so copy that quotes a
+ * starting price (homepage FAQ + FAQPage schema, overview facts, llms-full.txt) can never drift from the real
+ * price. Copy marks the spot with the literal token {startingPrice} (read via t.raw, so it is not ICU-interpolated).
+ */
+export async function getStartingPriceText(locale: "en" | "ar"): Promise<string> {
+  const plans = await fetchPublicPlans();
+  const cheapest = plans
+    .filter((plan) => !plan.isFree && plan.price > 0)
+    .sort((a, b) => a.price - b.price)[0];
+
+  if (!cheapest) {
+    return locale === "ar" ? "السعر المعروض في صفحة الأسعار" : "the monthly price listed on the pricing page";
+  }
+
+  const egp = new Intl.NumberFormat("en-US").format(cheapest.price);
+  const usd = new Intl.NumberFormat("en-US", { maximumFractionDigits: 2 }).format(cheapest.priceUsd);
+
+  return locale === "ar"
+    ? `${egp} جنيهاً شهرياً (${usd} دولاراً خارج مصر)`
+    : `EGP ${egp} per month in Egypt (USD ${usd} elsewhere)`;
+}
+
+export function withStartingPrice(text: string, startingPrice: string): string {
+  return text.replaceAll("{startingPrice}", startingPrice);
+}

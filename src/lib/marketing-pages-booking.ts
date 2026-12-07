@@ -117,6 +117,7 @@ export const bookingPages: MarketingPage[] = [
     content: {
       en: {
         title: "Website with Online Booking for Salons and Beauty Studios",
+        seoTitle: "Salon Booking Website Builder | QwickSite",
         eyebrow: "Fewer DMs, fewer no-shows, a fuller calendar",
         description:
           "Create a salon or beauty studio website with a service menu and online booking so clients choose a service and time themselves.",
@@ -151,6 +152,7 @@ export const bookingPages: MarketingPage[] = [
       },
       ar: {
         title: "موقع مع حجز أونلاين للصالونات واستوديوهات التجميل",
+        seoTitle: "منشئ موقع حجز للصالونات | QwickSite",
         eyebrow: "رسائل أقل، تغيّب أقل، ومواعيد أكثر امتلاءً",
         description:
           "أنشئ موقعاً لصالونك أو استوديو التجميل مع قائمة خدمات وحجز أونلاين يختار فيه العميل الخدمة والموعد بنفسه.",

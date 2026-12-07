@@ -1,5 +1,5 @@
 import { discoveryResponse, llmsFullTxt } from "@/lib/ai-discovery";
 
-export function GET() {
-  return discoveryResponse(llmsFullTxt(), "text/markdown; charset=utf-8");
+export async function GET() {
+  return discoveryResponse(await llmsFullTxt(), "text/markdown; charset=utf-8");
 }

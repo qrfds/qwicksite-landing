@@ -1,3 +1,4 @@
+import { getStartingPriceText } from "@/lib/public-plans";
 import { SITE_URL } from "@/lib/seo";
 
 const plainTextHeaders = {
@@ -59,7 +60,9 @@ export function llmsTxt() {
 `;
 }
 
-export function llmsFullTxt() {
+export async function llmsFullTxt() {
+  const startingPrice = await getStartingPriceText("en");
+
   return `# QwickSite
 
 > QwickSite is an AI website builder and ecommerce platform for founders and teams in Egypt and the Middle East and North Africa. Published by the QwickSite Team. First published 2026-07-25. Updated 2026-11-19.
@@ -72,7 +75,7 @@ QwickSite generates a business website from a short description in about 30 seco
 
 ## How much does it cost?
 
-A free plan is available. Paid plans start at $9 per month and include a 14-day money-back guarantee (QwickSite, 2026). Current prices are published at ${SITE_URL}/en/pricing.
+A free plan is available. Paid plans start at ${startingPrice} and include a 14-day money-back guarantee (QwickSite, 2026). Current prices are published at ${SITE_URL}/en/pricing.
 
 ## How do stores in Egypt get paid and ship?
 

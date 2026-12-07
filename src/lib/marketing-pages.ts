@@ -15,6 +15,8 @@ export type MarketingPageFaq = {
 
 export type MarketingPageContent = {
   title: string;
+  /** <title> tag when it should differ from the H1 (search query first, ~40-60 chars). */
+  seoTitle?: string;
   eyebrow: string;
   description: string;
   introduction: string;
@@ -68,6 +70,7 @@ export const marketingPages: MarketingPage[] = [
     content: {
       en: {
         title: "QwickSite Templates",
+        seoTitle: "Website & Online Store Templates | QwickSite",
         eyebrow: "Start from a proven structure",
         description:
           "Explore QwickSite templates for service websites, personal brands, and online stores, then customize every section in the visual builder.",
@@ -90,6 +93,7 @@ export const marketingPages: MarketingPage[] = [
       },
       ar: {
         title: "قوالب QwickSite",
+        seoTitle: "قوالب مواقع ومتاجر إلكترونية | QwickSite",
         eyebrow: "ابدأ من بنية مجرّبة",
         description:
           "استكشف قوالب QwickSite لمواقع الخدمات والعلامات الشخصية والمتاجر الإلكترونية، ثم خصص كل قسم عبر المحرر البصري.",
@@ -119,6 +123,7 @@ export const marketingPages: MarketingPage[] = [
     content: {
       en: {
         title: "Websites Built with QwickSite",
+        seoTitle: "Website Examples Built with QwickSite",
         eyebrow: "Real layout inspiration",
         description:
           "Review website and online store examples that show how QwickSite layouts organize content, products, and conversion paths.",
@@ -141,6 +146,7 @@ export const marketingPages: MarketingPage[] = [
       },
       ar: {
         title: "مواقع مبنية عبر QwickSite",
+        seoTitle: "أمثلة مواقع مبنية عبر QwickSite",
         eyebrow: "أفكار من تصميمات حقيقية",
         description:
           "استعرض أمثلة لمواقع ومتاجر إلكترونية توضح كيف تنظم تصميمات QwickSite المحتوى والمنتجات ومسارات التحويل.",
@@ -791,6 +797,7 @@ export const marketingPages: MarketingPage[] = [
     content: {
       en: {
         title: "Arabic Website Builder",
+        seoTitle: "Arabic Website Builder with RTL Support | QwickSite",
         eyebrow: "Create real right-to-left experiences",
         description:
           "Use QwickSite as an Arabic website builder for RTL business pages, bilingual content, and responsive online stores.",
@@ -831,6 +838,7 @@ export const marketingPages: MarketingPage[] = [
       },
       ar: {
         title: "منشئ مواقع عربية",
+        seoTitle: "منشئ مواقع عربية يدعم RTL | QwickSite",
         eyebrow: "أنشئ تجربة حقيقية من اليمين إلى اليسار",
         description:
           "استخدم QwickSite كمنشئ مواقع عربية لصفحات الأعمال باتجاه RTL والمحتوى ثنائي اللغة والمتاجر المتجاوبة.",
@@ -878,6 +886,7 @@ export const marketingPages: MarketingPage[] = [
     content: {
       en: {
         title: "QwickSite vs Shopify",
+        seoTitle: "QwickSite vs Shopify for Egypt & MENA Stores",
         eyebrow: "Choose the platform that fits the operation",
         description:
           "Compare QwickSite and Shopify across website creation, commerce scope, regional workflows, Arabic support, and operating model.",
@@ -907,6 +916,7 @@ export const marketingPages: MarketingPage[] = [
       },
       ar: {
         title: "QwickSite مقابل Shopify",
+        seoTitle: "QwickSite مقابل Shopify لمتاجر مصر والشرق الأوسط",
         eyebrow: "اختر المنصة المناسبة للتشغيل",
         description:
           "قارن بين QwickSite وShopify في إنشاء المواقع ونطاق التجارة وسير العمل الإقليمي ودعم العربية ونموذج التشغيل.",
@@ -943,6 +953,7 @@ export const marketingPages: MarketingPage[] = [
     content: {
       en: {
         title: "QwickSite vs Wix",
+        seoTitle: "QwickSite vs Wix: Arabic Website Builder Comparison",
         eyebrow: "Compare two hosted website builders",
         description:
           "Compare QwickSite and Wix for AI-assisted creation, visual editing, ecommerce, Arabic experiences, and regional business workflows.",
@@ -972,6 +983,7 @@ export const marketingPages: MarketingPage[] = [
       },
       ar: {
         title: "QwickSite مقابل Wix",
+        seoTitle: "QwickSite مقابل Wix: مقارنة منشئي المواقع العربية",
         eyebrow: "قارن بين منشئي مواقع مستضافين",
         description:
           "قارن بين QwickSite وWix في الإنشاء بمساعدة الذكاء الاصطناعي والتحرير البصري والتجارة وتجارب العربية وسير العمل الإقليمي.",
@@ -1008,6 +1020,7 @@ export const marketingPages: MarketingPage[] = [
     content: {
       en: {
         title: "QwickSite vs WordPress",
+        seoTitle: "QwickSite vs WordPress: Website Builder Comparison",
         eyebrow: "Hosted platform or open-source CMS",
         description:
           "Compare QwickSite’s hosted AI website builder with WordPress’s open-source CMS model, plugins, hosting, maintenance, and commerce options.",
@@ -1037,6 +1050,7 @@ export const marketingPages: MarketingPage[] = [
       },
       ar: {
         title: "QwickSite مقابل WordPress",
+        seoTitle: "QwickSite مقابل WordPress: مقارنة بناء المواقع",
         eyebrow: "منصة مستضافة أم نظام محتوى مفتوح المصدر",
         description:
           "قارن منشئ المواقع المستضاف في QwickSite بنموذج WordPress المفتوح المصدر والإضافات والاستضافة والصيانة وخيارات التجارة.",
@@ -1073,6 +1087,7 @@ export const marketingPages: MarketingPage[] = [
     content: {
       en: {
         title: "QwickSite vs Zid",
+        seoTitle: "QwickSite vs Zid: Saudi Ecommerce Platform Comparison",
         eyebrow: "Compare MENA commerce platforms",
         description:
           "Compare QwickSite and Zid across AI website creation, storefront management, Arabic experiences, regional operations, and integrations.",
@@ -1102,6 +1117,7 @@ export const marketingPages: MarketingPage[] = [
       },
       ar: {
         title: "QwickSite مقابل زد",
+        seoTitle: "QwickSite مقابل زد: مقارنة منصات التجارة في السعودية",
         eyebrow: "قارن منصات التجارة في المنطقة",
         description:
           "قارن بين QwickSite وزد في إنشاء المواقع بالذكاء الاصطناعي وإدارة المتجر وتجارب العربية والتشغيل الإقليمي والتكاملات.",
@@ -1138,6 +1154,7 @@ export const marketingPages: MarketingPage[] = [
     content: {
       en: {
         title: "QwickSite vs Salla",
+        seoTitle: "QwickSite vs Salla: Saudi Ecommerce Platform Comparison",
         eyebrow: "Compare regional store-building approaches",
         description:
           "Compare QwickSite and Salla across AI website creation, online store operations, Arabic support, regional workflows, and integrations.",
@@ -1167,6 +1184,7 @@ export const marketingPages: MarketingPage[] = [
       },
       ar: {
         title: "QwickSite مقابل سلة",
+        seoTitle: "QwickSite مقابل سلة: مقارنة منصات التجارة في السعودية",
         eyebrow: "قارن أساليب بناء المتاجر الإقليمية",
         description:
           "قارن بين QwickSite وسلة في إنشاء المواقع بالذكاء الاصطناعي وتشغيل المتاجر ودعم العربية وسير العمل الإقليمي والتكاملات.",
@@ -1203,6 +1221,7 @@ export const marketingPages: MarketingPage[] = [
     content: {
       en: {
         title: "AI Store Builder",
+        seoTitle: "AI Online Store Builder | QwickSite",
         eyebrow: "Create a storefront from a business brief",
         description:
           "QwickSite’s AI store builder helps businesses generate a starting storefront, edit it visually, and connect products and operations.",
@@ -1231,6 +1250,7 @@ export const marketingPages: MarketingPage[] = [
       },
       ar: {
         title: "منشئ متاجر بالذكاء الاصطناعي",
+        seoTitle: "منشئ متاجر إلكترونية بالذكاء الاصطناعي | QwickSite",
         eyebrow: "أنشئ واجهة متجر من وصف نشاطك",
         description:
           "يساعد منشئ المتاجر بالذكاء الاصطناعي في QwickSite الأنشطة على إنشاء واجهة أولية وتحريرها بصرياً وربط المنتجات والعمليات.",

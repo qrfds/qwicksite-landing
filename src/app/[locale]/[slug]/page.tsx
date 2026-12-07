@@ -78,7 +78,7 @@ export async function generateMetadata({
   return createPageMetadata({
     locale: localeKey,
     path: `/${slug}`,
-    title: pageTitle(content.title),
+    title: content.seoTitle ?? pageTitle(content.title),
     description: content.description,
   });
 }

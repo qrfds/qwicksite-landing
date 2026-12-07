@@ -15,7 +15,7 @@ export async function generateMetadata({
   return createPageMetadata({
     locale: locale as AppLocale,
     path: "/pricing",
-    title: `${t("titlePrefix")} ${t("titleHighlight")} | QwickSite`,
+    title: t("seoTitle"),
     description: t("description"),
   });
 }

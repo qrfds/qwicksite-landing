@@ -10,12 +10,20 @@ import FinalCTASection from "@/components/sections/FinalCTASection";
 import { Button } from "@/components/ui/button";
 import { Link } from "@/i18n/navigation";
 import { SITE_DATE_MODIFIED, SITE_DATE_PUBLISHED } from "@/lib/seo";
-import { getTranslations } from "next-intl/server";
+import { getLocale, getTranslations } from "next-intl/server";
+import { getStartingPriceText, withStartingPrice } from "@/lib/public-plans";
 
 export default async function HomePage() {
   const t = await getTranslations("home.seoOverview");
   const paragraphs = t.raw("paragraphs") as string[];
-  const facts = t.raw("facts") as string[];
+  const locale = (await getLocale()) === "ar" ? "ar" : "en";
+  const startingPrice = await getStartingPriceText(locale);
+  const facts = (t.raw("facts") as string[]).map((fact) => withStartingPrice(fact, startingPrice));
+  const faq = await getTranslations("home.faq");
+  const faqItems = (faq.raw("items") as Array<{ question: string; answer: string }>).map((item) => ({
+    question: item.question,
+    answer: withStartingPrice(item.answer, startingPrice),
+  }));
 
   return (
     <div className="min-h-screen">
@@ -81,7 +89,7 @@ export default async function HomePage() {
           </div>
         </section>
         <CaseStudySection />
-        <FAQSection />
+        <FAQSection items={faqItems} />
         <FinalCTASection />
       </main>
       <Footer />
