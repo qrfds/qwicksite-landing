@@ -3,14 +3,14 @@ import Image from "next/image";
 import { getTranslations } from "next-intl/server";
 
 const clientLogos = [
-  { src: "/images/clients/Optimum_oil.png", alt: "Optimum Oil logo, a red oil barrel" },
+  { src: "/images/clients/Optimum_oil.webp", alt: "Optimum Oil logo, a red oil barrel" },
   { src: "/images/clients/hn.svg", alt: "HN company logo" },
-  { src: "/images/clients/colorplay.png", alt: "Color Play logo with the tagline unwind, create, feel" },
+  { src: "/images/clients/colorplay.webp", alt: "Color Play logo with the tagline unwind, create, feel" },
   { src: "/images/clients/allianz.svg", alt: "Allianz company logo" },
-  { src: "/images/clients/lensaura.svg", alt: "Lens Aura company logo" },
-  { src: "/images/clients/bfas.png", alt: "Beltagy Football Analysis Services logo" },
-  { src: "/images/clients/Atomic_Rides.png", alt: "Atomic Rides logo, a bicycle with a lightning bolt" },
-  { src: "/images/clients/11_11.png", alt: "11:11 company logo" },
+  { src: "/images/clients/lensaura.webp", alt: "Lens Aura company logo" },
+  { src: "/images/clients/bfas.webp", alt: "Beltagy Football Analysis Services logo" },
+  { src: "/images/clients/Atomic_Rides.webp", alt: "Atomic Rides logo, a bicycle with a lightning bolt" },
+  { src: "/images/clients/11_11.webp", alt: "11:11 company logo" },
 ];
 
 const TrustSection = async () => {
@@ -55,7 +55,7 @@ const TrustSection = async () => {
                       title={logo.alt}
                       width={176}
                       height={64}
-                      unoptimized
+                      loading="lazy"
                       className="h-16 w-44 object-contain"
                     />
                   </div>

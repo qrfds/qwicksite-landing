@@ -29,7 +29,7 @@ export default function Analytics() {
         <>
           <Script
             src={`https://www.googletagmanager.com/gtag/js?id=${gaMeasurementId}`}
-            strategy="afterInteractive"
+            strategy="lazyOnload"
           />
           <Script id="qwicksite-ga4" strategy="afterInteractive">
             {`
@@ -46,7 +46,7 @@ export default function Analytics() {
 
       {validMetaPixelId ? (
         <>
-          <Script id="qwicksite-meta-pixel" strategy="afterInteractive">
+          <Script id="qwicksite-meta-pixel" strategy="lazyOnload">
             {`
               !function(f,b,e,v,n,t,s)
               {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
@@ -74,7 +74,7 @@ export default function Analytics() {
       ) : null}
 
       {validClarityId ? (
-        <Script id="qwicksite-clarity" strategy="afterInteractive">
+        <Script id="qwicksite-clarity" strategy="lazyOnload">
           {`
             (function(c,l,a,r,i,t,y){
               c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};

@@ -706,6 +706,30 @@ body {
   animation-play-state: paused;
 }
 
+/* Hero background paths: slow compositor-only drift (transform + opacity, no JS, no repaint) */
+@keyframes hero-paths-drift {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+    opacity: 0.85;
+  }
+  50% {
+    transform: translate3d(-3%, 2%, 0) scale(1.04);
+    opacity: 1;
+  }
+}
+
+.hero-paths-drift {
+  animation: hero-paths-drift 24s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-paths-drift,
+  .animate-marquee {
+    animation: none;
+  }
+}
+
 /* Typing cursor blink */
 @keyframes blink {
   0%, 100% { opacity: 1; }

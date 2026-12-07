@@ -12,6 +12,7 @@ import {
   type LucideIcon,
 } from "lucide-react";
 import Image from "next/image";
+import { SOCIAL_PROFILES, type SocialProfileName } from "@/lib/social-profiles";
 
 const TikTokIcon = ({ className }: { className?: string }) => (
   <svg viewBox="0 0 24 24" fill="currentColor" className={className} aria-hidden="true">
@@ -19,18 +20,13 @@ const TikTokIcon = ({ className }: { className?: string }) => (
   </svg>
 );
 
-// Replace each "link_here" with the real profile URL (or set the NEXT_PUBLIC_SOCIAL_<NAME>_URL env var).
-const SOCIAL_PROFILES: {
-  name: string;
-  href: string;
-  icon: LucideIcon | typeof TikTokIcon;
-}[] = [
-  { name: "Facebook", href: process.env.NEXT_PUBLIC_SOCIAL_FACEBOOK_URL || "https://www.facebook.com/qwicksite", icon: Facebook },
-  { name: "Instagram", href: process.env.NEXT_PUBLIC_SOCIAL_INSTAGRAM_URL || "https://www.instagram.com/qwicksiteai", icon: Instagram },
-  { name: "TikTok", href: process.env.NEXT_PUBLIC_SOCIAL_TIKTOK_URL || "https://www.tiktok.com/@qwicksite", icon: TikTokIcon },
-  { name: "YouTube", href: process.env.NEXT_PUBLIC_SOCIAL_YOUTUBE_URL || "https://www.youtube.com/@qwicksite", icon: Youtube },
-  { name: "LinkedIn", href: process.env.NEXT_PUBLIC_SOCIAL_LINKEDIN_URL || "https://www.linkedin.com/showcase/qwicksite-ai", icon: Linkedin },
-];
+const SOCIAL_ICONS: Record<SocialProfileName, LucideIcon | typeof TikTokIcon> = {
+  Facebook,
+  Instagram,
+  TikTok: TikTokIcon,
+  YouTube: Youtube,
+  LinkedIn: Linkedin,
+};
 
 const Footer = async () => {
   const t = await getTranslations("footer");
@@ -40,7 +36,7 @@ const Footer = async () => {
       href: "https://wa.me/201062034597",
       icon: MessageCircle,
     },
-    ...SOCIAL_PROFILES,
+    ...SOCIAL_PROFILES.map((profile) => ({ ...profile, icon: SOCIAL_ICONS[profile.name] })),
   ];
 
   const links = {

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import type { AppLocale } from "@/i18n/routing";
+import { SOCIAL_PROFILES } from "@/lib/social-profiles";
 
 export type JsonLdNode = Record<string, unknown>;
 
@@ -141,7 +142,8 @@ export function createPageMetadata({
 export function createOrganizationSchema(): JsonLdNode {
   const foundingDate = process.env.QWICKSITE_FOUNDING_DATE?.trim();
   const founderName = process.env.QWICKSITE_FOUNDER_NAME?.trim();
-  const socialUrls = (process.env.QWICKSITE_SOCIAL_URLS || "")
+  // QWICKSITE_SOCIAL_URLS still overrides; by default sameAs lists the profiles the footer links.
+  const socialUrls = (process.env.QWICKSITE_SOCIAL_URLS || SOCIAL_PROFILES.map((profile) => profile.href).join(","))
     .split(",")
     .map((url) => url.trim())
     .filter((url) => /^https:\/\//.test(url));

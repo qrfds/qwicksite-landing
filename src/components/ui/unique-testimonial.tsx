@@ -13,7 +13,7 @@ export function Testimonials() {
       author: t("items.0.author"),
       role: t("items.0.role"),
       avatar:
-        "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=96&h=96&q=75",
     },
     {
       id: 2,
@@ -21,7 +21,7 @@ export function Testimonials() {
       author: t("items.1.author"),
       role: t("items.1.role"),
       avatar:
-        "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=96&h=96&q=75",
     },
     {
       id: 3,
@@ -29,7 +29,7 @@ export function Testimonials() {
       author: t("items.2.author"),
       role: t("items.2.role"),
       avatar:
-        "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=96&h=96&q=75",
     },
   ];
 
@@ -108,7 +108,7 @@ export function Testimonials() {
                 <div className="relative flex-shrink-0">
                   <img
                     src={testimonial.avatar}
-                    alt={testimonial.author}
+                    alt=""
                     width={32}
                     height={32}
                     loading="lazy"

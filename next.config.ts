@@ -6,10 +6,27 @@ const nextConfig: NextConfig = {
   skipTrailingSlashRedirect: true,
   images: {
     formats: ["image/avif", "image/webp"],
-    minimumCacheTTL: 86400,
+    minimumCacheTTL: 2592000,
   },
   async headers() {
     return [
+      {
+        // Baseline security headers (Lighthouse "Best Practices" / Trust & Safety). HSTS is already sent by
+        // the host. No full CSP on purpose: a strict one needs per-request nonces for the inline GA/Pixel
+        // scripts, and nonces would force every page back into dynamic rendering.
+        source: "/:path*",
+        headers: [
+          { key: "X-Content-Type-Options", value: "nosniff" },
+          { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
+          { key: "X-Frame-Options", value: "SAMEORIGIN" },
+          { key: "Content-Security-Policy", value: "frame-ancestors 'self'" },
+          { key: "Cross-Origin-Opener-Policy", value: "same-origin-allow-popups" },
+          {
+            key: "Permissions-Policy",
+            value: "camera=(), microphone=(), geolocation=(), browsing-topics=()",
+          },
+        ],
+      },
       {
         source: "/.well-known/agent-skills/index.json",
         headers: [
@@ -64,7 +81,8 @@ const nextConfig: NextConfig = {
         headers: [
           {
             key: "Cache-Control",
-            value: "public, max-age=86400, stale-while-revalidate=604800",
+            // Rename a file when its content changes; browsers keep these for a year.
+            value: "public, max-age=31536000, stale-while-revalidate=86400",
           },
         ],
       },
