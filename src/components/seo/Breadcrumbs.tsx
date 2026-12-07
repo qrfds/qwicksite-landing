@@ -9,7 +9,7 @@ export default function Breadcrumbs({ items }: { items: BreadcrumbItem[] }) {
           const isCurrent = index === items.length - 1;
 
           return (
-            <li key={`${item.path}-${item.name}`} className="flex items-center gap-2">
+            <li key={`breadcrumb-${index}`} className="flex items-center gap-2">
               {index ? <span aria-hidden>/</span> : null}
               {isCurrent ? (
                 <span aria-current="page" className="text-foreground">
