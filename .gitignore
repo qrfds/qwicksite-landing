@@ -40,3 +40,8 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# project tracking (tools/goal-ledger)
+.goal-claim.lock
+.goal-claim.tmp
+.claude/worktrees/
