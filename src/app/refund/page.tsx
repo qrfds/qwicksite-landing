@@ -22,7 +22,7 @@ const sections = [
   {
     title: "Refund Policy",
     bullets: [
-      "Full refunds are available within 7 days of initial purchase for new subscribers.",
+      "Full refunds are available within 14 days of initial purchase for new subscribers.",
       "Refunds are processed within 5-10 business days to the original payment method.",
       "Subscription renewals are non-refundable unless required by applicable law.",
       "Partial refunds may be considered for documented technical issues that significantly impaired service.",
@@ -32,7 +32,7 @@ const sections = [
   {
     title: "Non-Refundable Situations",
     bullets: [
-      "Subscriptions canceled after the 7-day initial period.",
+      "Subscriptions canceled after the 14-day initial period.",
       "Downgrades from a higher-tier plan to a lower-tier plan.",
       "Unused time remaining on a subscription after cancellation.",
       "Services terminated due to violation of Terms of Service.",
@@ -98,7 +98,7 @@ export default async function RefundPage() {
         {
           title: "سياسة الاسترداد",
           bullets: [
-            "الاسترداد الكامل متاح خلال 7 أيام من الشراء الأولي للمشتركين الجدد.",
+            "الاسترداد الكامل متاح خلال 14 يومًا من الشراء الأولي للمشتركين الجدد.",
             "تتم معالجة الاستردادات خلال 5-10 أيام عمل إلى طريقة الدفع الأصلية.",
             "تجديدات الاشتراك غير قابلة للاسترداد ما لم يقتضي القانون خلاف ذلك.",
             "قد يُنظر في الاستردادات الجزبية للمشكلات التقنية الموثقة التي أثرت بشكل كبير على الخدمة.",
@@ -108,7 +108,7 @@ export default async function RefundPage() {
         {
           title: "حالات عدم الاسترداد",
           bullets: [
-            "الاشتراكات الملغاة بعد فترة الـ 7 أيام الأولى.",
+            "الاشتراكات الملغاة بعد فترة الـ 14 يومًا الأولى.",
             "الانتقال من خطة أعلى إلى خطة أقل.",
             "الوقت غير المستخدم المتبقي على الاشتراك بعد الإلغاء.",
             "الخدمات المُنهاة بسبب مخالفة شروط الاستخدام.",
@@ -158,7 +158,7 @@ export default async function RefundPage() {
           ? "شروط وأحكام الاستردادات والإلغاءات."
           : "Terms and conditions for refunds and cancellations."
       }
-      lastUpdated="April 9, 2026"
+      lastUpdated="December 17, 2026"
       sections={localizedSections}
       badgeLabel={isArabic ? "قانوني" : "Legal"}
       lastUpdatedLabel={isArabic ? "آخر تحديث" : "Last updated"}
