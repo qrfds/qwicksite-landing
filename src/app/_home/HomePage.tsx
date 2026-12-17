@@ -33,6 +33,8 @@ export default async function HomePage() {
         <TrustSection />
         <ShuffleHero />
         <BenefitsSection />
+        <CaseStudySection />
+        <FAQSection items={faqItems} />
         <section className="py-20" aria-labelledby="qwicksite-overview-title">
           <div className="container max-w-5xl">
             <article
@@ -88,8 +90,6 @@ export default async function HomePage() {
             </article>
           </div>
         </section>
-        <CaseStudySection />
-        <FAQSection items={faqItems} />
         <FinalCTASection />
       </main>
       <Footer />

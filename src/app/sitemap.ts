@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 import { routing } from "@/i18n/routing";
 import { blogPosts, getBlogPageCount } from "@/lib/blog-posts";
 import { marketingPages } from "@/lib/marketing-pages";
-import { absoluteUrl, localizedPath } from "@/lib/seo";
+import { absoluteUrl, localizedPath, SITE_DATE_MODIFIED } from "@/lib/seo";
 
 const fixedPaths = [
   "/",
@@ -45,7 +45,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
           ? new Date(article.dateModified)
           : marketingPage
             ? new Date(marketingPage.dateModified)
-            : contentUpdatedAt,
+            : path === "/"
+              ? new Date(SITE_DATE_MODIFIED)
+              : contentUpdatedAt,
         changeFrequency: path === "/" ? ("weekly" as const) : ("monthly" as const),
         priority: path === "/" ? 1 : path === "/pricing" || path === "/features" ? 0.9 : 0.7,
         alternates: {

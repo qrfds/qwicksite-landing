@@ -1,12 +1,9 @@
-import { Testimonials } from "@/components/ui/unique-testimonial";
 import Image from "next/image";
 import { getTranslations } from "next-intl/server";
 
 const clientLogos = [
   { src: "/images/clients/Optimum_oil.webp", alt: "Optimum Oil logo, a red oil barrel" },
-  { src: "/images/clients/hn.svg", alt: "HN company logo" },
   { src: "/images/clients/colorplay.webp", alt: "Color Play logo with the tagline unwind, create, feel" },
-  { src: "/images/clients/allianz.svg", alt: "Allianz company logo" },
   { src: "/images/clients/lensaura.webp", alt: "Lens Aura company logo" },
   { src: "/images/clients/bfas.webp", alt: "Beltagy Football Analysis Services logo" },
   { src: "/images/clients/Atomic_Rides.webp", alt: "Atomic Rides logo, a bicycle with a lightning bolt" },
@@ -35,7 +32,7 @@ const TrustSection = async () => {
         </div>
         
         {/* Marquee Container */}
-        <div className="relative overflow-hidden bg-gradient-to-r from-transparent via-card/20 to-transparent rounded-3xl py-8 mb-16">
+        <div className="relative overflow-hidden bg-gradient-to-r from-transparent via-card/20 to-transparent rounded-3xl py-8">
           {/* Marquee */}
           <div className="flex w-max animate-marquee whitespace-nowrap">
             {[0, 1].map((setIndex) => (
@@ -65,8 +62,6 @@ const TrustSection = async () => {
           </div>
         </div>
 
-        {/* Testimonials */}
-        <Testimonials />
       </div>
     </section>
   );

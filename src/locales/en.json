@@ -35,7 +35,7 @@
       "byline": "By QwickSite Team",
       "authorName": "QwickSite Team",
       "publishedLabel": "Published July 25, 2026",
-      "updatedLabel": "Updated November 19, 2026",
+      "updatedLabel": "Updated December 17, 2026",
       "facts": [
         "QwickSite generates a business website from a short description in about 30 seconds (QwickSite, 2026).",
         "Paid plans start at {startingPrice}, and a free plan is available (QwickSite, 2026).",
@@ -51,8 +51,8 @@
       "aboutLink": "About QwickSite"
     },
     "trust": {
-      "title": "Who trusts QwickSite with their store?",
-      "description": "Join thousands of companies that trust QwickSite to power their online presence."
+      "title": "Who builds their store with QwickSite?",
+      "description": "110+ stores created and EGP 700K+ in merchant sales so far, from Egyptian brands like these."
     },
     "testimonials": {
       "title": "What do customers say about QwickSite?",
@@ -149,7 +149,7 @@
       },
       "cta": {
         "title": "Ready to write your success story?",
-        "description": "Join thousands of entrepreneurs who chose the faster, smarter way to build online.",
+        "description": "Join the Egyptian brands already selling with QwickSite.",
         "button": "Start Your Journey"
       }
     },
@@ -158,24 +158,28 @@
       "description": "Everything you need to know about QwickSite. Can't find what you're looking for? Contact our support team.",
       "items": [
         {
+          "question": "Can QwickSite answer my Instagram DMs?",
+          "answer": "Yes. Connect your Instagram account and QwickSite answers common questions like price and availability with an order link, using Meta's official messaging API, so your account stays safe. Every order lands in your dashboard."
+        },
+        {
           "question": "Do I need coding skills to use QwickSite?",
           "answer": "Absolutely not! QwickSite is designed for everyone. Our AI handles all the technical work, and our visual editor lets you make changes with simple drag-and-drop. No coding knowledge required."
         },
         {
           "question": "How much does QwickSite cost?",
-          "answer": "We offer flexible pricing starting with a free forever plan. Paid plans start at {startingPrice} with advanced features, custom domains, and priority support (QwickSite, 2026). All plans include a 14-day money-back guarantee (QwickSite, 2026)."
+          "answer": "You can start on the free plan with no card. Paid plans start at {startingPrice} with a custom domain, more products and priority support (QwickSite, 2026). Every paid plan comes with a 14-day money-back guarantee (QwickSite, 2026)."
         },
         {
-          "question": "Can I migrate from Shopify or WooCommerce?",
-          "answer": "Yes! Our seamless import tool can migrate your existing store, products, and customer data in minutes. We also provide free migration assistance to ensure nothing is lost in the process."
+          "question": "I already sell on Shopify or WooCommerce. Can I use QwickSite?",
+          "answer": "Yes. You can connect a Shopify store to bring your products, cart and checkout into QwickSite. WooCommerce stores can be connected today, with full product sync on the way."
         },
         {
           "question": "Is QwickSite scalable for growing businesses?",
-          "answer": "Absolutely. QwickSite is built for growth. Our infrastructure automatically scales with your traffic, and our e-commerce features handle everything from small shops to enterprise-level stores with thousands of products."
+          "answer": "Yes. QwickSite runs on scalable cloud infrastructure, and the store handles a growing catalog with variants, inventory, discounts and order management as your business grows."
         },
         {
           "question": "What kind of support do you provide?",
-          "answer": "We offer 24/7 chat support, comprehensive documentation, video tutorials, and free onboarding calls for paid plans. Our team is committed to your success every step of the way."
+          "answer": "Support by email (support@qwicksite.com) and WhatsApp, plus documentation and onboarding help when you set up your store."
         },
         {
           "question": "How fast will my website load?",
@@ -185,13 +189,13 @@
     },
     "finalCta": {
       "title": "How fast can your business go online?",
-      "description": "Stop losing customers to competitors with better websites. Join thousands of entrepreneurs who chose the faster, smarter way to build online.",
+      "description": "Describe your business, let AI build your store, and start taking orders with cash on delivery, InstaPay and wallets.",
       "features": [
-        "AI generates your site in 30 seconds",
-        "Built-in e-commerce & payment processing",
-        "Drag-and-drop editor (no coding)",
-        "Mobile-responsive & SEO optimized",
-        "24/7 support & free migration"
+        "AI builds your store from one sentence",
+        "Cash on delivery, InstaPay and wallets",
+        "Instagram DMs answered with an order link",
+        "Arabic-first, mobile-ready and SEO-ready",
+        "Drag-and-drop editor, no coding"
       ],
       "primaryButton": "Start Free & Launch Your Store Today",
       "secondaryButton": "Book a Demo",

@@ -23,27 +23,6 @@ const CaseStudySection = async () => {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
-            <div className="text-center">
-              <div className="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center mx-auto mb-3">
-                <span className="text-2xl font-bold text-primary">6</span>
-              </div>
-              <p className="text-sm text-foreground">{t("stats.0.label")}</p>
-            </div>
-            <div className="text-center">
-              <div className="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center mx-auto mb-3">
-                <span className="text-2xl font-bold text-primary">$50K</span>
-              </div>
-              <p className="text-sm text-foreground">{t("stats.1.label")}</p>
-            </div>
-            <div className="text-center">
-              <div className="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center mx-auto mb-3">
-                <span className="text-2xl font-bold text-primary">95%</span>
-              </div>
-              <p className="text-sm text-foreground">{t("stats.2.label")}</p>
-            </div>
-          </div>
-
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
             <Card className="bg-card/60 backdrop-blur-sm border border-border/50 shadow-soft">
               <CardContent className="p-6">
