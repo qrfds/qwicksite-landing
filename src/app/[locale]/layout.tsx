@@ -32,6 +32,7 @@ export default async function LocaleLayout({
     common: allMessages.common,
     header: allMessages.header,
     pricingPage: allMessages.pricingPage,
+    pricingCalculator: allMessages.pricingCalculator,
     home: {
       testimonials: allMessages.home.testimonials,
     },

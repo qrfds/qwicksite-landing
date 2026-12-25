@@ -206,7 +206,7 @@ export default function PricingCalculator({ features, currencyView }: Props) {
   };
 
   return (
-    <section id="calculator" aria-labelledby="calc-title" className="mt-20 scroll-mt-24">
+    <section id="calculator" aria-labelledby="calc-title" className="mt-20 scroll-mt-24 pb-24 lg:pb-0">
       <div className="mx-auto mb-8 max-w-3xl space-y-3 text-center">
         <Badge variant="outline" className="border-primary/30 bg-card/40 px-3 py-1 text-sm">{t("badge")}</Badge>
         <h2 id="calc-title" className="text-3xl font-bold tracking-tight md:text-4xl">{t("title")}</h2>
@@ -214,7 +214,7 @@ export default function PricingCalculator({ features, currencyView }: Props) {
       </div>
 
       <div className="grid gap-6 lg:grid-cols-[1.1fr_1fr] lg:items-start">
-        <div className="rounded-2xl border border-border/60 bg-card/50 p-4 sm:p-6">
+        <div className="min-w-0 rounded-2xl border border-border/60 bg-card/50 p-4 sm:p-6">
           <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
             <div>
               <h3 className="text-lg font-semibold">{t("pickTitle")}</h3>
@@ -297,7 +297,7 @@ export default function PricingCalculator({ features, currencyView }: Props) {
           </div>
         </div>
 
-        <div id="calc-result" className="scroll-mt-24 space-y-4 lg:sticky lg:top-24" aria-live="polite" style={{ minHeight: 280 }}>
+        <div id="calc-result" className="min-w-0 scroll-mt-24 space-y-4 lg:sticky lg:top-24" aria-live="polite" style={{ minHeight: 280 }}>
           {selectedCount === 0 ? (
             <div className="grid min-h-[280px] place-items-center rounded-2xl border border-dashed border-border/70 p-8 text-center">
               <div>
@@ -339,7 +339,7 @@ export default function PricingCalculator({ features, currencyView }: Props) {
         </div>
       </div>
       {best && selectedCount > 0 ? (
-        <div className="fixed inset-x-0 bottom-0 z-40 border-t border-border/70 bg-background/95 px-4 py-3 backdrop-blur lg:hidden">
+        <div className="fixed inset-x-0 bottom-0 z-40 border-t border-border/70 bg-background/95 px-4 pt-3 pb-[calc(env(safe-area-inset-bottom)+0.75rem)] backdrop-blur lg:hidden">
           <button type="button" onClick={() => document.getElementById("calc-result")?.scrollIntoView({ behavior: "smooth" })} className="flex w-full items-center justify-between gap-3 text-start">
             <span className="text-sm">
               <span className="block text-xs text-muted-foreground">{t("best")}</span>
