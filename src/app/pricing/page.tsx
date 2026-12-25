@@ -5,6 +5,8 @@ import { getLocale, getTranslations } from "next-intl/server";
 import PricingPlansSection from "@/components/sections/PricingPlansSection";
 import { getDefaultCurrencyView } from "@/lib/visitor-region";
 import { getPricingPlans } from "@/lib/pricing-plans";
+import { fetchCalculatorCatalog } from "@/lib/public-plans";
+import PricingCalculator from "@/components/sections/PricingCalculator";
 import Breadcrumbs from "@/components/seo/Breadcrumbs";
 import JsonLd from "@/components/seo/JsonLd";
 import { createBreadcrumbSchema, createWebPageSchema } from "@/lib/seo";
@@ -15,6 +17,7 @@ export default async function PricingPage() {
   const t = await getTranslations("pricingPage");
   const currencyView = await getDefaultCurrencyView();
   const { plans, isLive } = await getPricingPlans(t);
+  const calculatorFeatures = await fetchCalculatorCatalog();
 
   // The hand-authored comparison table below assumes the fixed
   // launch/growth/expansion shape (translated per-tier rows) -- it can't
@@ -72,6 +75,8 @@ export default async function PricingPage() {
           </div>
 
           <PricingPlansSection plans={plans} currencyView={currencyView} />
+
+          {calculatorFeatures ? <PricingCalculator features={calculatorFeatures} currencyView={currencyView} /> : null}
 
           {featureComparison.length > 0 ? (
             <div className="mt-14 overflow-hidden rounded-2xl border border-border/60 bg-card/50">

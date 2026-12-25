@@ -97,3 +97,26 @@ export async function getStartingPriceText(locale: "en" | "ar"): Promise<string>
 export function withStartingPrice(text: string, startingPrice: string): string {
   return text.replaceAll("{startingPrice}", startingPrice);
 }
+
+export interface CalculatorFeature {
+  code: string;
+  name: string;
+  group: string;
+  kind: "count" | "switch";
+  unit?: string;
+  max: number;
+  buyableAsAddon: boolean;
+}
+
+/** The features the pricing-page calculator offers (backend: GET /pricing/advisor/catalog). Null on any failure: the page then simply omits the calculator. */
+export async function fetchCalculatorCatalog(): Promise<CalculatorFeature[] | null> {
+  try {
+    const res = await fetch(`${API_BASE}/pricing/advisor/catalog`, { next: { revalidate: REVALIDATE_SECONDS } });
+    if (!res.ok) return null;
+    const data = await res.json();
+    return Array.isArray(data?.features) && data.features.length ? data.features : null;
+  } catch (err) {
+    console.error("[public-plans] calculator catalog unavailable", err);
+    return null;
+  }
+}

@@ -125,9 +125,15 @@
       "title": "How did Comfytix launch with QwickSite?",
       "description": "See how Youssef used QwickSite to launch Comfytix, an online massage chairs store, and scale quickly.",
       "stats": [
-        { "label": "Weeks to launch" },
-        { "label": "Revenue in 6 months" },
-        { "label": "Customer satisfaction" }
+        {
+          "label": "Weeks to launch"
+        },
+        {
+          "label": "Revenue in 6 months"
+        },
+        {
+          "label": "Customer satisfaction"
+        }
       ],
       "cards": {
         "challenge": {
@@ -223,12 +229,12 @@
     "documentation": "Documentation",
     "apiReference": "API Reference",
     "status": "Status",
-      "privacy": "Privacy",
-      "terms": "Terms",
-      "delivery": "Delivery",
-      "refund": "Refund",
-      "cookiePolicy": "Cookie Policy",
-      "licenses": "Licenses"
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "delivery": "Delivery",
+    "refund": "Refund",
+    "cookiePolicy": "Cookie Policy",
+    "licenses": "Licenses"
   },
   "featuresPage": {
     "seoTitle": "QwickSite Features: AI Website & Store Builder",
@@ -254,23 +260,60 @@
     "componentCategories": [
       {
         "title": "Basic Elements",
-        "blocks": ["Text", "Image", "Video", "Rich Text", "HTML/Embed", "Map", "PDF", "Avatar First Card"]
+        "blocks": [
+          "Text",
+          "Image",
+          "Video",
+          "Rich Text",
+          "HTML/Embed",
+          "Map",
+          "PDF",
+          "Avatar First Card"
+        ]
       },
       {
         "title": "Brand & Storytelling",
-        "blocks": ["Banner", "About", "Service", "Experience", "Skills", "Reviews", "Clients", "Portfolio", "Media Collage"]
+        "blocks": [
+          "Banner",
+          "About",
+          "Service",
+          "Experience",
+          "Skills",
+          "Reviews",
+          "Clients",
+          "Portfolio",
+          "Media Collage"
+        ]
       },
       {
         "title": "Marketing & Conversion",
-        "blocks": ["Contact", "FAQ", "Newsletter", "Popup", "Notification", "Blogs", "Product Holder", "Marquee"]
+        "blocks": [
+          "Contact",
+          "FAQ",
+          "Newsletter",
+          "Popup",
+          "Notification",
+          "Blogs",
+          "Product Holder",
+          "Marquee"
+        ]
       },
       {
         "title": "Layout & Commerce Blocks",
-        "blocks": ["Card", "Carousel", "Grid", "Footer"]
+        "blocks": [
+          "Card",
+          "Carousel",
+          "Grid",
+          "Footer"
+        ]
       },
       {
         "title": "Events & Professional",
-        "blocks": ["Agenda", "Speakers", "Side Info"]
+        "blocks": [
+          "Agenda",
+          "Speakers",
+          "Side Info"
+        ]
       }
     ],
     "eyeLensShowcase": {
@@ -291,10 +334,30 @@
         "livePreview": "Live preview"
       },
       "lensOptions": [
-        { "id": "green", "label": "Emerald Green", "swatch": "#4A8D68", "imageSrc": "/images/qwicksite-emerald-lens-product-preview.webp" },
-        { "id": "hezulnut", "label": "Hazelnut", "swatch": "#8A6A45", "imageSrc": "/images/qwicksite-hazelnut-lens-product-preview.webp" },
-        { "id": "blue", "label": "Ocean Blue", "swatch": "#5A8DCB", "imageSrc": "/images/qwicksite-ocean-blue-lens-product-preview.webp" },
-        { "id": "brown", "label": "Warm Brown", "swatch": "#7A4B2F", "imageSrc": "/images/qwicksite-warm-brown-lens-product-preview.webp" }
+        {
+          "id": "green",
+          "label": "Emerald Green",
+          "swatch": "#4A8D68",
+          "imageSrc": "/images/qwicksite-emerald-lens-product-preview.webp"
+        },
+        {
+          "id": "hezulnut",
+          "label": "Hazelnut",
+          "swatch": "#8A6A45",
+          "imageSrc": "/images/qwicksite-hazelnut-lens-product-preview.webp"
+        },
+        {
+          "id": "blue",
+          "label": "Ocean Blue",
+          "swatch": "#5A8DCB",
+          "imageSrc": "/images/qwicksite-ocean-blue-lens-product-preview.webp"
+        },
+        {
+          "id": "brown",
+          "label": "Warm Brown",
+          "swatch": "#7A4B2F",
+          "imageSrc": "/images/qwicksite-warm-brown-lens-product-preview.webp"
+        }
       ]
     },
     "ctaTitle": "Ready to launch your SEO storefront faster?",
@@ -407,8 +470,13 @@
       ]
     },
     "highlightsList": {
-      "growth": ["WhatsApp Commerce"],
-      "expansion": ["COD Verification", "Multi-Region/VAT Compliance"]
+      "growth": [
+        "WhatsApp Commerce"
+      ],
+      "expansion": [
+        "COD Verification",
+        "Multi-Region/VAT Compliance"
+      ]
     },
     "comparisonRows": [
       {
@@ -503,5 +571,92 @@
     "paymentNote": "Card, transfer, or configured local payment options are handled during account setup.",
     "supportNote": "Paid plans include onboarding help for domains, store setup, and commerce configuration.",
     "continue": "Continue to Account Setup"
+  },
+  "pricingCalculator": {
+    "badge": "Plan or add-ons?",
+    "title": "Not sure which plan? Pick what you need.",
+    "description": "Tick the features you want and we price every way to get them: each plan on its own, or a smaller plan plus a few add-ons. You see the cheapest one first.",
+    "pickTitle": "What do you need?",
+    "pickHint": "Choose features and amounts. You can change them any time.",
+    "selected": "{count} selected",
+    "clear": "Clear all",
+    "emptyTitle": "Pick a feature to see the cheapest way to get it",
+    "emptyBody": "Your answer updates as you choose.",
+    "loading": "Working out the best price…",
+    "error": "We could not price this right now. Please try again in a moment.",
+    "best": "Cheapest for you",
+    "perMonth": "per month",
+    "perYear": "per year",
+    "billedYearly": "billed yearly",
+    "youSave": "{amount} less than the next best option",
+    "closeBy": "Only {amount} more gets you {plan}, which includes more.",
+    "plan": "Plan",
+    "addons": "Add-ons",
+    "alsoIncludes": "{plan} also includes {count} more features",
+    "cannotTitle": "Not possible on this plan",
+    "cannotNoAddon": "{feature} can only come from a bigger plan.",
+    "cannotNoPrice": "{feature} has no add-on price in your currency.",
+    "cannotTooLarge": "{feature} is above what we can add.",
+    "payOnce": "Or pay once for {feature}: {amount} (cheaper after {months} months)",
+    "notes": "List prices before any coupon, affiliate code or tax. Add-ons can be cancelled any time. Prices shown in {currency}.",
+    "startWith": "Start with {plan}",
+    "seeAll": "See every option",
+    "hideAll": "Hide other options",
+    "decrease": "Fewer {feature}",
+    "increase": "More {feature}",
+    "groups": {
+      "store": "Your store",
+      "selling": "Selling",
+      "marketing": "Marketing and insights",
+      "automation": "Automation and AI",
+      "team": "Team",
+      "content": "Content and media",
+      "more": "More"
+    },
+    "features": {
+      "website_count": "Websites",
+      "domain_count": "Custom domains",
+      "locals_count": "Languages",
+      "currency_converter_count": "Display currencies",
+      "store_search": "Storefront search",
+      "remove_branding": "Remove “Powered by Qwicksite”",
+      "user_products_count": "Products",
+      "product_count": "Pages and cards",
+      "product_category_count": "Categories",
+      "brands_count": "Brands",
+      "variants_per_product": "Variants per product",
+      "discount_count": "Coupons",
+      "bundles": "Product bundles",
+      "digital_products": "Digital products",
+      "cart_deals": "Cart deals",
+      "size_guides": "Size guides",
+      "custom_inputs": "Custom product details",
+      "shipping_profiles": "Shipping profiles",
+      "tax_rules": "Tax rules",
+      "customer_accounts": "Customer accounts",
+      "booking_payments": "Booking payments",
+      "booking_questions_per_service": "Booking questions per service",
+      "commerce_flow_builder": "Order flows",
+      "insights_funnel": "Business insights",
+      "cart_recovery": "Cart recovery emails",
+      "loyalty": "Loyalty program",
+      "ab_testing_count": "A/B tests",
+      "slip_email": "Order slip emails",
+      "slip_export": "Order slip export",
+      "slip_design": "Order slip design",
+      "ai_assistant_count": "AI assistant messages a month",
+      "api_key_count": "API keys",
+      "webhook_count": "Webhooks",
+      "user_count": "Team members",
+      "custom_role_count": "Custom roles",
+      "media_storage_mb": "Media storage (MB)",
+      "publish_revert_count": "Restorable versions",
+      "extra_count": "Components",
+      "blogs_count": "Blogs",
+      "blog_blocks_per_post": "Blocks per blog post",
+      "blog_scheduling": "Blog post scheduling",
+      "custom_provider_count": "Custom store providers",
+      "supplier_integrations": "Supplier connections"
+    }
   }
 }

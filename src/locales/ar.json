@@ -125,9 +125,15 @@
       "title": "كيف أطلق Comfytix متجره مع QwickSite؟",
       "description": "شاهد كيف استخدم يوسف QwickSite لإطلاق Comfytix، متجر كراسي مساج عبر الإنترنت، والتوسع بسرعة.",
       "stats": [
-        { "label": "أسابيع حتى الإطلاق" },
-        { "label": "إيرادات خلال 6 أشهر" },
-        { "label": "رضا العملاء" }
+        {
+          "label": "أسابيع حتى الإطلاق"
+        },
+        {
+          "label": "إيرادات خلال 6 أشهر"
+        },
+        {
+          "label": "رضا العملاء"
+        }
       ],
       "cards": {
         "challenge": {
@@ -223,12 +229,12 @@
     "documentation": "التوثيق",
     "apiReference": "مرجع API",
     "status": "حالة الخدمة",
-      "privacy": "الخصوصية",
-      "terms": "الشروط",
-      "delivery": "التوصيل",
-      "refund": "الاسترداد",
-      "cookiePolicy": "سياسة الكوكيز",
-      "licenses": "التراخيص"
+    "privacy": "الخصوصية",
+    "terms": "الشروط",
+    "delivery": "التوصيل",
+    "refund": "الاسترداد",
+    "cookiePolicy": "سياسة الكوكيز",
+    "licenses": "التراخيص"
   },
   "featuresPage": {
     "seoTitle": "مميزات QwickSite: منشئ المواقع والمتاجر الذكي",
@@ -254,23 +260,60 @@
     "componentCategories": [
       {
         "title": "العناصر الأساسية",
-        "blocks": ["نص", "صورة", "فيديو", "نص منسق", "HTML/Embed", "خريطة", "PDF", "بطاقة أفاتار أولى"]
+        "blocks": [
+          "نص",
+          "صورة",
+          "فيديو",
+          "نص منسق",
+          "HTML/Embed",
+          "خريطة",
+          "PDF",
+          "بطاقة أفاتار أولى"
+        ]
       },
       {
         "title": "الهوية والسرد",
-        "blocks": ["بانر", "من نحن", "خدمة", "خبرة", "مهارات", "مراجعات", "عملاء", "معرض أعمال", "كولاج وسائط"]
+        "blocks": [
+          "بانر",
+          "من نحن",
+          "خدمة",
+          "خبرة",
+          "مهارات",
+          "مراجعات",
+          "عملاء",
+          "معرض أعمال",
+          "كولاج وسائط"
+        ]
       },
       {
         "title": "التسويق والتحويل",
-        "blocks": ["تواصل", "الأسئلة الشائعة", "نشرة بريدية", "نافذة منبثقة", "إشعار", "مدونات", "حاوية منتجات", "شريط متحرك"]
+        "blocks": [
+          "تواصل",
+          "الأسئلة الشائعة",
+          "نشرة بريدية",
+          "نافذة منبثقة",
+          "إشعار",
+          "مدونات",
+          "حاوية منتجات",
+          "شريط متحرك"
+        ]
       },
       {
         "title": "كتل التخطيط والتجارة",
-        "blocks": ["بطاقة", "دوّار", "شبكة", "تذييل"]
+        "blocks": [
+          "بطاقة",
+          "دوّار",
+          "شبكة",
+          "تذييل"
+        ]
       },
       {
         "title": "الفعاليات والاحترافي",
-        "blocks": ["جدول أعمال", "المتحدثون", "معلومات جانبية"]
+        "blocks": [
+          "جدول أعمال",
+          "المتحدثون",
+          "معلومات جانبية"
+        ]
       }
     ],
     "eyeLensShowcase": {
@@ -291,10 +334,30 @@
         "livePreview": "معاينة مباشرة"
       },
       "lensOptions": [
-        { "id": "green", "label": "أخضر زمردي", "swatch": "#4A8D68", "imageSrc": "/images/qwicksite-emerald-lens-product-preview.webp" },
-        { "id": "hezulnut", "label": "عسلي", "swatch": "#8A6A45", "imageSrc": "/images/qwicksite-hazelnut-lens-product-preview.webp" },
-        { "id": "blue", "label": "أزرق محيطي", "swatch": "#5A8DCB", "imageSrc": "/images/qwicksite-ocean-blue-lens-product-preview.webp" },
-        { "id": "brown", "label": "بني دافئ", "swatch": "#7A4B2F", "imageSrc": "/images/qwicksite-warm-brown-lens-product-preview.webp" }
+        {
+          "id": "green",
+          "label": "أخضر زمردي",
+          "swatch": "#4A8D68",
+          "imageSrc": "/images/qwicksite-emerald-lens-product-preview.webp"
+        },
+        {
+          "id": "hezulnut",
+          "label": "عسلي",
+          "swatch": "#8A6A45",
+          "imageSrc": "/images/qwicksite-hazelnut-lens-product-preview.webp"
+        },
+        {
+          "id": "blue",
+          "label": "أزرق محيطي",
+          "swatch": "#5A8DCB",
+          "imageSrc": "/images/qwicksite-ocean-blue-lens-product-preview.webp"
+        },
+        {
+          "id": "brown",
+          "label": "بني دافئ",
+          "swatch": "#7A4B2F",
+          "imageSrc": "/images/qwicksite-warm-brown-lens-product-preview.webp"
+        }
       ]
     },
     "ctaTitle": "جاهز لإطلاق متجر SEO أسرع؟",
@@ -407,8 +470,13 @@
       ]
     },
     "highlightsList": {
-      "growth": ["تجارة الواتساب"],
-      "expansion": ["تأكيد الدفع عند الاستلام", "امتثال متعدد المناطق/الضريبة"]
+      "growth": [
+        "تجارة الواتساب"
+      ],
+      "expansion": [
+        "تأكيد الدفع عند الاستلام",
+        "امتثال متعدد المناطق/الضريبة"
+      ]
     },
     "comparisonRows": [
       {
@@ -503,5 +571,92 @@
     "paymentNote": "تتم معالجة البطاقة أو التحويل أو خيارات الدفع المحلية أثناء إعداد الحساب.",
     "supportNote": "تشمل الخطط المدفوعة مساعدة في التجهيز للنطاقات وإعداد المتجر وتكوين التجارة.",
     "continue": "المتابعة لإعداد الحساب"
+  },
+  "pricingCalculator": {
+    "badge": "باقة ولا إضافات؟",
+    "title": "مش عارف أنهي باقة؟ اختار اللي محتاجه.",
+    "description": "علّم على المميزات اللي عايزها وإحنا نحسبلك كل طريقة توصل بيها لها: كل باقة لوحدها، أو باقة أصغر ومعاها كام إضافة. وتشوف الأرخص الأول.",
+    "pickTitle": "محتاج إيه؟",
+    "pickHint": "اختار المميزات والكميات. وتقدر تغيّر في أي وقت.",
+    "selected": "{count} مختارة",
+    "clear": "مسح الكل",
+    "emptyTitle": "اختار ميزة وشوف أرخص طريقة توصل بيها لها",
+    "emptyBody": "الإجابة بتتحدّث وإنت بتختار.",
+    "loading": "بنحسبلك أحسن سعر…",
+    "error": "مقدرناش نحسب السعر دلوقتي. جرّب تاني بعد لحظة.",
+    "best": "الأرخص ليك",
+    "perMonth": "في الشهر",
+    "perYear": "في السنة",
+    "billedYearly": "بالدفع السنوي",
+    "youSave": "أرخص بـ {amount} من أقرب اختيار بعده",
+    "closeBy": "بـ {amount} زيادة بس توصل لباقة {plan}، وفيها مميزات أكتر.",
+    "plan": "الباقة",
+    "addons": "الإضافات",
+    "alsoIncludes": "باقة {plan} فيها كمان {count} ميزة زيادة",
+    "cannotTitle": "مش ممكن على الباقة دي",
+    "cannotNoAddon": "{feature} بتيجي من باقة أكبر بس.",
+    "cannotNoPrice": "{feature} مالهاش سعر إضافة بعملتك.",
+    "cannotTooLarge": "{feature} أكبر من اللي نقدر نضيفه.",
+    "payOnce": "أو ادفع مرة واحدة لـ {feature}: {amount} (أوفر بعد {months} شهر)",
+    "notes": "الأسعار قبل أي كوبون أو كود شركاء أو ضريبة. تقدر تلغي الإضافات في أي وقت. الأسعار بـ {currency}.",
+    "startWith": "ابدأ بباقة {plan}",
+    "seeAll": "شوف كل الاختيارات",
+    "hideAll": "إخفاء باقي الاختيارات",
+    "decrease": "تقليل {feature}",
+    "increase": "زيادة {feature}",
+    "groups": {
+      "store": "متجرك",
+      "selling": "البيع",
+      "marketing": "التسويق والتحليلات",
+      "automation": "الأتمتة والذكاء الاصطناعي",
+      "team": "الفريق",
+      "content": "المحتوى والملفات",
+      "more": "المزيد"
+    },
+    "features": {
+      "website_count": "مواقع",
+      "domain_count": "دومينات مخصصة",
+      "locals_count": "لغات",
+      "currency_converter_count": "عملات العرض",
+      "store_search": "البحث في المتجر",
+      "remove_branding": "إزالة «Powered by Qwicksite»",
+      "user_products_count": "منتجات",
+      "product_count": "صفحات وكروت",
+      "product_category_count": "تصنيفات",
+      "brands_count": "ماركات",
+      "variants_per_product": "اختيارات لكل منتج",
+      "discount_count": "كوبونات",
+      "bundles": "باقات المنتجات",
+      "digital_products": "منتجات رقمية",
+      "cart_deals": "عروض السلة",
+      "size_guides": "أدلة المقاسات",
+      "custom_inputs": "تفاصيل منتج مخصصة",
+      "shipping_profiles": "ملفات الشحن",
+      "tax_rules": "قواعد الضريبة",
+      "customer_accounts": "حسابات العملاء",
+      "booking_payments": "دفع الحجوزات",
+      "booking_questions_per_service": "أسئلة الحجز لكل خدمة",
+      "commerce_flow_builder": "مسارات الطلبات",
+      "insights_funnel": "تحليلات الأعمال",
+      "cart_recovery": "إيميلات استرجاع السلة",
+      "loyalty": "برنامج الولاء",
+      "ab_testing_count": "اختبارات A/B",
+      "slip_email": "إيميلات إيصال الطلب",
+      "slip_export": "تصدير إيصال الطلب",
+      "slip_design": "تصميم إيصال الطلب",
+      "ai_assistant_count": "رسائل المساعد الذكي في الشهر",
+      "api_key_count": "مفاتيح API",
+      "webhook_count": "ويب هوكس",
+      "user_count": "أعضاء الفريق",
+      "custom_role_count": "أدوار مخصصة",
+      "media_storage_mb": "مساحة الملفات (ميجا)",
+      "publish_revert_count": "نسخ يمكن استرجاعها",
+      "extra_count": "مكونات",
+      "blogs_count": "مدونات",
+      "blog_blocks_per_post": "بلوكات في كل مقال",
+      "blog_scheduling": "جدولة المقالات",
+      "custom_provider_count": "مزودو متجر مخصصون",
+      "supplier_integrations": "ربط الموردين"
+    }
   }
 }
