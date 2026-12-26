@@ -297,7 +297,7 @@ export default function PricingCalculator({ features, currencyView }: Props) {
           </div>
         </div>
 
-        <div id="calc-result" className="min-w-0 scroll-mt-24 space-y-4 lg:sticky lg:top-24" aria-live="polite" style={{ minHeight: 280 }}>
+        <div id="calc-result" className="min-w-0 scroll-mt-24 space-y-4 lg:sticky lg:top-24 lg:max-h-[calc(100vh-7rem)] lg:overflow-y-auto lg:pe-1" aria-live="polite" style={{ minHeight: 280 }}>
           {selectedCount === 0 ? (
             <div className="grid min-h-[280px] place-items-center rounded-2xl border border-dashed border-border/70 p-8 text-center">
               <div>

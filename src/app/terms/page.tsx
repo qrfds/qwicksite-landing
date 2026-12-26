@@ -27,6 +27,15 @@ const sections = [
     ],
   },
   {
+    title: "Free Trials",
+    bullets: [
+      "A free trial gives a paid plan's features for the stated number of days.",
+      "Where no card is asked for, your store moves to the free plan when it ends unless you subscribe. Your content is kept.",
+      "Where a card is asked for, it is charged the plan price when the trial ends unless you cancel before then.",
+      "One trial per store, unless we offer you another. Some limits may be lower during a trial.",
+    ],
+  },
+  {
     title: "Acceptable Use",
     bullets: [
       "Do not use QwickSite for unlawful, harmful, fraudulent, or deceptive activity.",
@@ -102,6 +111,15 @@ export default async function TermsPage() {
           ],
         },
         {
+          title: "التجربة المجانية",
+          bullets: [
+            "تمنحك التجربة المجانية ميزات خطة مدفوعة للمدة المذكورة.",
+            "إذا لم نطلب بطاقة، ينتقل متجرك إلى الخطة المجانية عند انتهائها ما لم تشترك، ويبقى محتواك محفوظًا.",
+            "إذا طلبنا بطاقة، يُخصم سعر الخطة منها عند انتهاء التجربة ما لم تُلغِ قبل ذلك.",
+            "تجربة واحدة لكل متجر، إلا إذا عرضنا عليك غيرها. قد تكون بعض الحدود أقل أثناء التجربة.",
+          ],
+        },
+        {
           title: "الاستخدام المقبول",
           bullets: [
             "يُمنع استخدام QwickSite في أنشطة غير قانونية أو ضارة أو احتيالية أو مضللة.",
@@ -152,7 +170,7 @@ export default async function TermsPage() {
       slug="terms"
       title={isArabic ? "شروط الاستخدام" : "Terms of Service"}
       subtitle={isArabic ? "القواعد والشروط المنظمة لاستخدام QwickSite." : "Rules and conditions for using QwickSite."}
-      lastUpdated="March 27, 2026"
+      lastUpdated="December 26, 2026"
       sections={localizedSections}
       badgeLabel={isArabic ? "قانوني" : "Legal"}
       lastUpdatedLabel={isArabic ? "آخر تحديث" : "Last updated"}

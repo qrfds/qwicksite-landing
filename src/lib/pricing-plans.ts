@@ -15,6 +15,9 @@ export type RegionPrice = {
 };
 
 export type Plan = {
+  /** Days of free trial the plan offers now; absent or 0 means none. */
+  trialDays?: number;
+  trialRequiresCard?: boolean;
   id: PlanId;
   name: string;
   tagline?: string;
@@ -43,6 +46,8 @@ function mapPublicPlanToPlan(p: PublicPlan, t: PricingMessages): Plan {
     name: p.name,
     description: p.description,
     popular: p.isRecommended,
+    trialDays: p.trialDays,
+    trialRequiresCard: p.trialRequiresCard,
     cta,
     href: "https://app.qwicksite.com/register",
     features: p.features,

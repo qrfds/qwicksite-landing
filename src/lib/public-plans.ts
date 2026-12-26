@@ -21,6 +21,10 @@ export interface PublicPlan {
   yearlyPerMonth: number;
   priceUsd: number;
   yearlyPerMonthUsd: number;
+  /** Free trial length; 0 when the plan offers none. */
+  trialDays: number;
+  /** International visitors give a card to start this plan's trial. */
+  trialRequiresCard: boolean;
 }
 
 const API_BASE = process.env.QWICKSITE_API_URL || "https://api.qwicksite.com/api/v1";
@@ -64,6 +68,8 @@ export async function fetchPublicPlans(): Promise<PublicPlan[]> {
         yearlyPerMonth: p.yearlyPerMonth ?? p.price ?? 0,
         priceUsd: p.priceUsd ?? 0,
         yearlyPerMonthUsd: p.yearlyPerMonthUsd ?? p.priceUsd ?? 0,
+        trialDays: p.isFree ? 0 : Number(p.trialDays) || 0,
+        trialRequiresCard: Boolean(p.trialRequiresCard),
       }));
   } catch (err) {
     console.error("[public-plans] failed to fetch live plans, falling back to static pricing", err);
