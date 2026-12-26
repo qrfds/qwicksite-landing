@@ -148,9 +148,9 @@ export default function PricingPlansSection({ plans, currencyView }: Props) {
                 ) : null}
               </CardContent>
 
-              <CardFooter className="mt-auto">
+              <CardFooter className="mt-auto flex-col gap-2">
                 {plan.trialDays ? (
-                  <p className="mb-2 text-center text-sm font-medium text-primary">
+                  <p className="text-center text-sm font-medium text-primary">
                     {locale === "ar" ? `تجربة مجانية لمدة ${plan.trialDays} يومًا` : `${plan.trialDays}-day free trial`}
                     {/* A card may be asked of international (USD) visitors, so only promise otherwise when none is. */}
                     {plan.trialRequiresCard && currencyView !== "egypt" ? "" : locale === "ar" ? "، بدون بيانات دفع" : ", no payment details"}
