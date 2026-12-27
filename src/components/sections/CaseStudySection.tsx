@@ -6,6 +6,7 @@ import { Link } from "@/i18n/navigation";
 
 const CaseStudySection = async () => {
   const t = await getTranslations("home.caseStudy");
+  const stats = t.raw("stats") as Array<{ value: string; label: string }>;
 
   return (
     <section className="py-20">
@@ -24,24 +25,14 @@ const CaseStudySection = async () => {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
-            <div className="text-center">
-              <div className="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center mx-auto mb-3">
-                <span className="text-2xl font-bold text-primary">6</span>
+            {stats.map((stat) => (
+              <div key={stat.label} className="text-center">
+                <div className="mx-auto mb-3 flex min-h-12 min-w-12 items-center justify-center rounded-xl bg-primary/10 px-3">
+                  <span className="text-lg font-bold text-primary md:text-xl">{stat.value}</span>
+                </div>
+                <p className="text-sm text-foreground">{stat.label}</p>
               </div>
-              <p className="text-sm text-foreground">{t("stats.0.label")}</p>
-            </div>
-            <div className="text-center">
-              <div className="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center mx-auto mb-3">
-                <span className="text-2xl font-bold text-primary">$50K</span>
-              </div>
-              <p className="text-sm text-foreground">{t("stats.1.label")}</p>
-            </div>
-            <div className="text-center">
-              <div className="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center mx-auto mb-3">
-                <span className="text-2xl font-bold text-primary">95%</span>
-              </div>
-              <p className="text-sm text-foreground">{t("stats.2.label")}</p>
-            </div>
+            ))}
           </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">

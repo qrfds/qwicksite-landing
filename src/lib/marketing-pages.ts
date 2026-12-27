@@ -699,7 +699,7 @@ export const marketingPages: MarketingPage[] = [
           {
             title: "Start free and scale the platform",
             paragraphs: [
-              "Begin on the free plan with no credit card, validate the store with real orders, and upgrade for a custom domain, advanced features, and higher limits as the Egyptian business grows. Paid plans include a 14-day money-back guarantee.",
+              "Begin on the free plan with no credit card, validate the store with real orders, and upgrade for a custom domain, advanced features, and higher limits as the Egyptian business grows. New subscribers can request a full refund within 7 days of the first purchase.",
             ],
           },
         ],
@@ -712,7 +712,7 @@ export const marketingPages: MarketingPage[] = [
           {
             question: "Can I start an Egyptian online store for free?",
             answer:
-              "Yes. QwickSite has a free plan with no credit card required, and paid plans add a custom domain and advanced features with a 14-day money-back guarantee.",
+              "Yes. QwickSite has a free plan with no credit card required, and paid plans add a custom domain and advanced features and new subscribers can request a full refund within 7 days of the first purchase.",
           },
         ],
       },
@@ -746,7 +746,7 @@ export const marketingPages: MarketingPage[] = [
           {
             title: "ابدأ مجاناً ووسّع المنصة",
             paragraphs: [
-              "ابدأ على الخطة المجانية بدون بطاقة ائتمان، وتحقق من المتجر عبر طلبات حقيقية، ثم رقِّ للحصول على نطاق مخصص ومزايا متقدمة وحدود أعلى مع نمو النشاط المصري. والخطط المدفوعة تشمل ضمان استرداد خلال 14 يوماً.",
+              "ابدأ على الخطة المجانية بدون بطاقة ائتمان، وتحقق من المتجر عبر طلبات حقيقية، ثم رقِّ للحصول على نطاق مخصص ومزايا متقدمة وحدود أعلى مع نمو النشاط المصري. ويمكن للمشتركين الجدد طلب استرداد كامل خلال 7 أيام من أول عملية شراء.",
             ],
           },
         ],
@@ -759,7 +759,7 @@ export const marketingPages: MarketingPage[] = [
           {
             question: "هل يمكنني بدء متجر إلكتروني مصري مجاناً؟",
             answer:
-              "نعم. يوفر QwickSite خطة مجانية بدون بطاقة ائتمان، وتضيف الخطط المدفوعة نطاقاً مخصصاً ومزايا متقدمة مع ضمان استرداد خلال 14 يوماً.",
+              "نعم. يوفر QwickSite خطة مجانية بدون بطاقة ائتمان، وتضيف الخطط المدفوعة نطاقاً مخصصاً ومزايا متقدمة ويمكن للمشتركين الجدد طلب استرداد كامل خلال 7 أيام من أول عملية شراء.",
           },
         ],
       },
@@ -863,7 +863,7 @@ export const marketingPages: MarketingPage[] = [
           {
             title: "Start free and launch quickly",
             paragraphs: [
-              "Begin on the free plan with no credit card, build your Arabic website in minutes rather than days, and upgrade for a custom domain and advanced features when you are ready. Paid plans include a 14-day money-back guarantee.",
+              "Begin on the free plan with no credit card, build your Arabic website in minutes rather than days, and upgrade for a custom domain and advanced features when you are ready. New subscribers can request a full refund within 7 days of the first purchase.",
             ],
           },
         ],
@@ -910,7 +910,7 @@ export const marketingPages: MarketingPage[] = [
           {
             title: "ابدأ مجاناً وأطلق بسرعة",
             paragraphs: [
-              "ابدأ على الخطة المجانية بدون بطاقة ائتمان، وابنِ موقعك العربي في دقائق بدلاً من أيام، ثم رقِّ للحصول على نطاق مخصص ومزايا متقدمة عند الاستعداد. والخطط المدفوعة تشمل ضمان استرداد خلال 14 يوماً.",
+              "ابدأ على الخطة المجانية بدون بطاقة ائتمان، وابنِ موقعك العربي في دقائق بدلاً من أيام، ثم رقِّ للحصول على نطاق مخصص ومزايا متقدمة عند الاستعداد. ويمكن للمشتركين الجدد طلب استرداد كامل خلال 7 أيام من أول عملية شراء.",
             ],
           },
         ],
@@ -1364,7 +1364,7 @@ export const marketingPages: MarketingPage[] = [
           {
             title: "Start free, upgrade only when you grow",
             paragraphs: [
-              "QwickSite is a free ecommerce website builder to start with: launch on the free plan with no credit card required, then move to a paid plan for a custom domain and advanced features once the store is making sales. Every paid plan is backed by a 14-day money-back guarantee.",
+              "QwickSite is a free ecommerce website builder to start with: launch on the free plan with no credit card required, then move to a paid plan for a custom domain and advanced features once the store is making sales. New subscribers can request a full refund within 7 days of the first purchase.",
             ],
           },
           {
@@ -1434,7 +1434,7 @@ export const marketingPages: MarketingPage[] = [
           {
             title: "ابدأ مجاناً ورقِّ خطتك عند النمو فقط",
             paragraphs: [
-              "QwickSite منشئ متاجر إلكترونية مجاني للبدء: أطلق متجرك على الخطة المجانية بدون بطاقة ائتمان، ثم انتقل إلى خطة مدفوعة للحصول على نطاق مخصص ومزايا متقدمة عندما يبدأ المتجر في البيع. وكل خطة مدفوعة مدعومة بضمان استرداد خلال 14 يوماً.",
+              "QwickSite منشئ متاجر إلكترونية مجاني للبدء: أطلق متجرك على الخطة المجانية بدون بطاقة ائتمان، ثم انتقل إلى خطة مدفوعة للحصول على نطاق مخصص ومزايا متقدمة عندما يبدأ المتجر في البيع. ويمكن للمشتركين الجدد طلب استرداد كامل خلال 7 أيام من أول عملية شراء.",
             ],
           },
           {

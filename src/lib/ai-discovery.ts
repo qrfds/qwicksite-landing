@@ -27,6 +27,11 @@ export function llmsTxt() {
 - [Pricing](${SITE_URL}/en/pricing): Current plans, prices, currencies, and included features.
 - [Templates](${SITE_URL}/en/templates): Starting structures for websites and online stores.
 - [Examples](${SITE_URL}/en/examples): Examples of QwickSite website and store layouts.
+- [Ecommerce website builder in Egypt](${SITE_URL}/en/online-store-builder-egypt): Store builder for Egyptian merchants, including a free plan.
+- [Ecommerce platform Egypt](${SITE_URL}/en/ecommerce-platform-egypt): Catalog, checkout, and order operations for Egypt.
+- [Arabic website builder](${SITE_URL}/en/arabic-website-builder): Arabic-first and bilingual storefronts.
+- [Sell on Instagram and WhatsApp](${SITE_URL}/en/sell-on-instagram-and-whatsapp): Social selling connected to the store catalog.
+- [Blog](${SITE_URL}/en/blog): Guides for selling online in Egypt, Arabic stores, and cash on delivery.
 
 ## Company and help
 
@@ -49,6 +54,9 @@ export function llmsTxt() {
 - [Arabic product overview](${SITE_URL}/ar/what-is-qwicksite): Canonical Arabic product explanation.
 - [Arabic pricing](${SITE_URL}/ar/pricing): Current plans and prices in Arabic.
 - [Arabic support](${SITE_URL}/ar/support): Support and contact options in Arabic.
+- [Arabic store builder in Egypt](${SITE_URL}/ar/online-store-builder-egypt): Arabic page for launching an online store in Egypt.
+- [Arabic website builder](${SITE_URL}/ar/arabic-website-builder): Arabic page for RTL and bilingual storefronts.
+- [Arabic blog](${SITE_URL}/ar/blog): Arabic guides for selling online in Egypt.
 
 ## Discovery
 
@@ -65,25 +73,25 @@ export async function llmsFullTxt() {
 
   return `# QwickSite
 
-> QwickSite is an AI website builder and ecommerce platform for founders and teams in Egypt and the Middle East and North Africa. Published by the QwickSite Team. First published 2026-07-25. Updated 2026-11-19.
+> QwickSite is an AI website builder and ecommerce platform for founders and teams in Egypt and the Middle East and North Africa. Published by the QwickSite Team. First published 2026-07-25. Updated 2026-12-27.
 
 ## What is QwickSite?
 
-QwickSite lets a business create a responsive Arabic or English website, then edit and publish it without writing code (QwickSite, 2026). The same account can run an online store: product catalog, cart, checkout, and order management.
+QwickSite lets a business create a responsive Arabic or English website, then edit and publish it without writing code. The same account can run an online store: product catalog, cart, checkout, and order management.
 
-QwickSite generates a business website from a short description in about 30 seconds (QwickSite, 2026). The builder includes more than 67 components, Arabic right-to-left layout, custom domains, and a theme gallery (QwickSite, 2026).
+QwickSite generates a business website from a short description in about 30 seconds. The builder includes Arabic right-to-left layout, custom domains, and a theme gallery.
 
 ## How much does it cost?
 
-A free plan is available. Paid plans start at ${startingPrice} and include a 14-day money-back guarantee (QwickSite, 2026). Current prices are published at ${SITE_URL}/en/pricing.
+A free plan is available. Paid plans start at ${startingPrice}. New subscribers can request a full refund within 7 days of the first purchase; see ${SITE_URL}/en/refund. Current prices are published at ${SITE_URL}/en/pricing.
 
 ## How do stores in Egypt get paid and ship?
 
-Stores can take cash on delivery, InstaPay, bank transfer, and mobile wallets (QwickSite, 2026). Shipping for Egypt can use Dlvago. Checkout supports discount codes, tax rules, payment-slip upload, and guest checkout with order tracking (QwickSite, 2026).
+Stores can take cash on delivery, InstaPay, bank transfer, and mobile wallets. Shipping for Egypt can use Dlvago. Checkout supports discount codes, tax rules, payment-slip upload, and guest checkout with order tracking.
 
 ## Which tools are included?
 
-WhatsApp Business, Instagram DM commerce, Shopify and WooCommerce product sync, a social commerce inbox, transactional order email, analytics, UTM tracking, and an AI shop assistant for products, orders, and inventory (QwickSite, 2026).
+WhatsApp Business, Instagram DM commerce, Shopify and WooCommerce product sync, a social commerce inbox, transactional order email, analytics, UTM tracking, and an AI shop assistant for products, orders, and inventory.
 
 ## Who publishes this?
 
@@ -94,6 +102,9 @@ The QwickSite Team publishes this site for QRFDS, 17 Abbas El Akkad, Nasr City, 
 - Product overview: ${SITE_URL}/en/what-is-qwicksite
 - Features: ${SITE_URL}/en/features
 - Pricing: ${SITE_URL}/en/pricing
+- Ecommerce website builder in Egypt: ${SITE_URL}/en/online-store-builder-egypt
+- Arabic website builder: ${SITE_URL}/en/arabic-website-builder
+- Blog: ${SITE_URL}/en/blog
 - About: ${SITE_URL}/en/about
 - Support: ${SITE_URL}/en/support
 - Arabic overview: ${SITE_URL}/ar
@@ -131,6 +142,6 @@ Location: Nasr City, Cairo, Egypt
 /* SITE */
 Language: English, Arabic
 Standards: HTML, CSS, JSON-LD
-Updated: 2026-11-19
+Updated: 2026-12-27
 `;
 }

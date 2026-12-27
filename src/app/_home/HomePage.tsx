@@ -28,7 +28,7 @@ export default async function HomePage() {
   return (
     <div className="min-h-screen">
       <Header />
-      <main>
+      <main id="main-content">
         <HeroSection />
         <TrustSection />
         <ShuffleHero />
@@ -83,6 +83,12 @@ export default async function HomePage() {
                 </Button>
                 <Button asChild variant="ghost">
                   <Link href="/about">{t("aboutLink")}</Link>
+                </Button>
+                <Button asChild variant="ghost">
+                  <Link href="/online-store-builder-egypt">{t("storeBuilderLink")}</Link>
+                </Button>
+                <Button asChild variant="ghost">
+                  <Link href="/arabic-website-builder">{t("arabicLink")}</Link>
                 </Button>
               </div>
             </article>

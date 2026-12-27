@@ -67,6 +67,14 @@ const Footer = async () => {
       { name: t("cookiePolicy"), href: "/cookie-policy" },
       { name: t("licenses"), href: "/licenses" },
     ],
+    solutions: [
+      { name: t("storeBuilderEgypt"), href: "/online-store-builder-egypt" },
+      { name: t("arabicBuilder"), href: "/arabic-website-builder" },
+      { name: t("ecommerceEgypt"), href: "/ecommerce-platform-egypt" },
+      { name: t("instagramWhatsapp"), href: "/sell-on-instagram-and-whatsapp" },
+      { name: t("vsShopify"), href: "/qwicksite-vs-shopify" },
+      { name: t("vsZid"), href: "/qwicksite-vs-zid" },
+    ],
   };
 
   return (
@@ -188,6 +196,19 @@ const Footer = async () => {
             </ul>
           </div>
         </div>
+
+        <nav aria-label={t("solutions")} className="mt-12 border-t border-border/50 pt-8">
+          <h2 className="mb-4 text-sm font-semibold">{t("solutions")}</h2>
+          <ul className="flex flex-wrap gap-x-5 gap-y-2">
+            {links.solutions.map((link) => (
+              <li key={link.href}>
+                <Link href={link.href} className="text-sm text-muted-foreground hover:text-foreground transition-colors">
+                  {link.name}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </nav>
 
         <div className="border-t border-border/50 mt-12 pt-8 flex flex-col sm:flex-row justify-between items-center">
           <p className="text-sm text-muted-foreground">

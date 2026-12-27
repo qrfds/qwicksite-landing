@@ -14,6 +14,7 @@ export default function DocumentShell({
   children: React.ReactNode;
 }>) {
   const isArabic = locale === "ar";
+  const skipLabel = isArabic ? "تخطي إلى المحتوى" : "Skip to content";
 
   return (
     <html lang={locale} dir={isArabic ? "rtl" : "ltr"} suppressHydrationWarning>
@@ -24,6 +25,9 @@ export default function DocumentShell({
         <link rel="help" href="/ai.txt" type="text/plain" />
       </head>
       <body className={`${fontVariables} antialiased`} suppressHydrationWarning={true}>
+        <a href="#main-content" className="skip-to-content">
+          {skipLabel}
+        </a>
         <ThemeProvider attribute="class" defaultTheme="dark" enableSystem disableTransitionOnChange>
           <div className="min-h-screen w-full relative">
             {/* Dark Mode Background */}

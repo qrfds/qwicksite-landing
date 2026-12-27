@@ -65,6 +65,7 @@ export function GET() {
     "# ==========================================",
     "",
     `Sitemap: ${SITE_URL}/sitemap.xml`,
+    `Host: ${SITE_URL}`,
     "",
   ].join("\n");
 

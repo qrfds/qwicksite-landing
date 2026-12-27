@@ -1,7 +1,8 @@
-import { getLocale } from "next-intl/server";
+import { getTranslations } from "next-intl/server";
 import { cn } from "@/lib/utils";
 import { images } from "@/components/scrolling-card-section/images";
 import Image from "next/image";
+import { Link } from "@/i18n/navigation";
 
 type ImageTile = {
   id: number;
@@ -9,7 +10,7 @@ type ImageTile = {
   alt: string;
 };
 
-const baseTiles: ImageTile[] = images.slice(0, 16).map((img, index) => ({
+const baseTiles: ImageTile[] = images.slice(0, 9).map((img, index) => ({
   id: index + 1,
   src: img.src,
   alt: img.alt,
@@ -31,34 +32,16 @@ const generateSquares = (items: ImageTile[]) =>
     </div>
   ));
 
-const contentByLocale = {
-  en: {
-    badge: "Live examples from QwickSite",
-    title: "Which pages convert after launch?",
-    description:
-      "See real storefront and landing page visuals built with QwickSite. Mix proven layouts, strong messaging, and clear CTAs to ship faster.",
-    cta: "Start building free",
-  },
-  ar: {
-    badge: "نماذج حية من QwickSite",
-    title: "أي الصفحات تحقق تحويلات بعد الإطلاق؟",
-    description:
-      "شاهد نماذج متاجر وصفحات هبوط حقيقية مبنية عبر QwickSite. استخدم تصميمات مجربة ورسائل واضحة ودعوات إجراء قوية للإطلاق أسرع.",
-    cta: "ابدأ البناء مجاناً",
-  },
-} as const;
-
 export const ShuffleHero = async () => {
-  const locale = await getLocale();
-  const copy = locale === "ar" ? contentByLocale.ar : contentByLocale.en;
+  const t = await getTranslations("home.examples");
 
   return (
     <section className="mx-auto grid w-full max-w-6xl grid-cols-1 items-center gap-8 px-8 py-12 md:grid-cols-2">
       <div>
-        <span className="mb-4 block text-xs font-medium text-primary md:text-sm">{copy.badge}</span>
-        <h3 className="text-foreground text-4xl font-semibold md:text-6xl">{copy.title}</h3>
-        <p className="my-4 text-base text-muted-foreground md:my-6 md:text-lg">{copy.description}</p>
-        <a
+        <span className="mb-4 block text-xs font-medium text-primary md:text-sm">{t("badge")}</span>
+        <h2 className="text-foreground text-3xl font-semibold md:text-5xl">{t("title")}</h2>
+        <p className="my-4 text-base text-muted-foreground md:my-6 md:text-lg">{t("description")}</p>
+        <Link
           href="https://app.qwicksite.com/register"
           target="_blank"
           rel="noopener noreferrer"
@@ -68,8 +51,8 @@ export const ShuffleHero = async () => {
             "focus-visible:ring-ring focus-visible:ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2",
           )}
         >
-          {copy.cta}
-        </a>
+          {t("cta")}
+        </Link>
       </div>
       <ShuffleGrid />
     </section>

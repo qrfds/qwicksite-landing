@@ -1,6 +1,7 @@
 "use client";
 
 import {useLocale, useTranslations} from "next-intl";
+import {useSearchParams} from "next/navigation";
 import {ChevronDown, Languages} from "lucide-react";
 import {Button} from "@/components/ui/button";
 import {
@@ -23,6 +24,9 @@ export default function LanguageSwitcher() {
   const t = useTranslations("header");
   const pathname = usePathname();
   const router = useRouter();
+  const searchParams = useSearchParams();
+  const query = searchParams.toString();
+  const href = query ? `${pathname}?${query}` : pathname;
 
   const currentLanguage = languages.find((language) => language.locale === locale) ?? languages[0];
 
@@ -45,7 +49,7 @@ export default function LanguageSwitcher() {
         <DropdownMenuRadioGroup
           value={locale}
           onValueChange={(nextLocale) =>
-            router.replace(pathname, {locale: nextLocale as AppLocale})
+            router.replace(href, {locale: nextLocale as AppLocale})
           }
         >
           {languages.map((language) => (

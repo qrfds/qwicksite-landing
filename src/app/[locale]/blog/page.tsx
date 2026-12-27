@@ -8,6 +8,7 @@ import Breadcrumbs from "@/components/seo/Breadcrumbs";
 import JsonLd from "@/components/seo/JsonLd";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent } from "@/components/ui/card";
+import Image from "next/image";
 import { Link } from "@/i18n/navigation";
 import { routing, type AppLocale } from "@/i18n/routing";
 import { getBlogPage, getBlogPageCount } from "@/lib/blog-posts";
@@ -97,7 +98,7 @@ export default async function BlogPage({
       />
       <Header />
       <Breadcrumbs items={breadcrumbs} />
-      <main className="pb-16 pt-8">
+      <main id="main-content" className="pb-16 pt-8">
         <section className="container">
           <div className="mx-auto mb-12 max-w-4xl text-center">
             <Badge variant="outline" className="mb-5 border-primary/30 bg-card/40">
@@ -113,7 +114,16 @@ export default async function BlogPage({
             <>
               <div className="mx-auto grid max-w-5xl gap-6 md:grid-cols-2">
                 {posts.map((post) => (
-                  <Card key={post.slug} className="border-border/60 bg-card/50">
+                  <Card key={post.slug} className="overflow-hidden border-border/60 bg-card/50">
+                    <Link href={`/blog/${post.slug}`} className="block">
+                      <Image
+                        src={post.image}
+                        alt={post.content[localeKey].title}
+                        width={800}
+                        height={450}
+                        className="h-44 w-full object-cover"
+                      />
+                    </Link>
                     <CardContent className="p-6">
                       <p className="text-sm text-muted-foreground">
                         {new Intl.DateTimeFormat(localeKey, { dateStyle: "long" }).format(

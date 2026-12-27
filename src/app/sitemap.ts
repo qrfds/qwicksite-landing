@@ -20,7 +20,7 @@ const fixedPaths = [
   "/licenses",
 ];
 
-const contentUpdatedAt = new Date("2026-07-25T00:00:00.000Z");
+const contentUpdatedAt = new Date("2026-12-27T00:00:00.000Z");
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const paths = [

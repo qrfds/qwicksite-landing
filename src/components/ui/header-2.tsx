@@ -1,6 +1,6 @@
 'use client';
 
-import React from 'react';
+import React, { Suspense } from 'react';
 import { useTranslations } from 'next-intl';
 import Image from 'next/image';
 import { Button, buttonVariants } from '@/components/ui/button';
@@ -78,7 +78,9 @@ export function Header() {
               {link.label}
             </Link>
           ))}
-          <LanguageSwitcher />
+          <Suspense fallback={null}>
+            <LanguageSwitcher />
+          </Suspense>
           <Button asChild variant="outline">
             <Link href="https://app.qwicksite.com/login">
               {tc('signIn')}
@@ -112,7 +114,7 @@ export function Header() {
       <div
         id="mobile-navigation-menu"
         className={cn(
-          'bg-background/90 fixed top-14 right-0 bottom-0 left-0 z-50 flex flex-col overflow-hidden border-y md:hidden',
+          'bg-background fixed top-14 right-0 bottom-0 left-0 z-50 flex flex-col overflow-hidden border-y md:hidden',
           open ? 'block' : 'hidden',
         )}
       >
@@ -141,7 +143,9 @@ export function Header() {
 
           <div className="flex flex-col gap-2">
             <div className="mb-2">
-              <LanguageSwitcher />
+              <Suspense fallback={null}>
+                <LanguageSwitcher />
+              </Suspense>
             </div>
             <Button asChild variant="outline" className="w-full">
               <Link

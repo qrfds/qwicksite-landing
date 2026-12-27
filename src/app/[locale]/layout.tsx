@@ -33,9 +33,6 @@ export default async function LocaleLayout({
     header: allMessages.header,
     pricingPage: allMessages.pricingPage,
     pricingCalculator: allMessages.pricingCalculator,
-    home: {
-      testimonials: allMessages.home.testimonials,
-    },
   };
   const isArabic = locale === "ar";
 

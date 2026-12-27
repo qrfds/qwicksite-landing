@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "AI Website Builder & Online Store for MENA | QwickSite",
-    "description": "QwickSite is an AI Website Builder and Ecommerce Platform for Egypt and MENA, helping businesses launch Arabic websites and online stores quickly."
+    "title": "Ecommerce Website Builder in Egypt | QwickSite",
+    "description": "Build an Arabic or English online store in Egypt with QwickSite. AI website builder, cash on delivery, WhatsApp selling, and a free plan to start."
   },
   "common": {
     "startFree": "Start Free Now",
@@ -16,17 +16,15 @@
     "support": "Support",
     "languageLabel": "Language",
     "switchToArabic": "عربي",
-    "switchToEnglish": "EN"
+    "switchToEnglish": "EN",
+    "skipToContent": "Skip to content"
   },
   "hero": {
     "badge": "Built for merchants in Egypt & MENA",
-    "title": "How do you launch an online store",
-    "titleAccent": "in 30 seconds?",
+    "title": "Ecommerce website builder in Egypt",
+    "titleAccent": "Launch in 30 seconds",
     "description": "No code. Arabic-first. Cash on delivery ready. Turn your idea into a store you can build and manage with AI.",
-    "footnote": "No credit card required · Start with the free plan",
-    "byline": "By QwickSite Team",
-    "published": "Published July 25, 2026",
-    "sourcedClaim": "An Arabic or English storefront can be generated from a short description in about 30 seconds (QwickSite, 2026)."
+    "footnote": "No credit card required · Start with the free plan"
   },
   "home": {
     "seoOverview": {
@@ -35,44 +33,50 @@
       "byline": "By QwickSite Team",
       "authorName": "QwickSite Team",
       "publishedLabel": "Published July 25, 2026",
-      "updatedLabel": "Updated November 19, 2026",
+      "updatedLabel": "Updated December 27, 2026",
       "facts": [
-        "QwickSite generates a business website from a short description in about 30 seconds (QwickSite, 2026).",
-        "Paid plans start at {startingPrice}, and a free plan is available (QwickSite, 2026).",
-        "Stores in Egypt can take cash on delivery, InstaPay, bank transfer, and mobile wallets (QwickSite, 2026).",
-        "The builder includes more than 67 components, Arabic right-to-left layout, and a product catalog with variants (QwickSite, 2026)."
+        "QwickSite generates a business website from a short description in about 30 seconds.",
+        "Paid plans start at {startingPrice}, and a free plan is available.",
+        "Stores in Egypt can take cash on delivery, InstaPay, bank transfer, and mobile wallets.",
+        "The builder includes Arabic right-to-left layout, a product catalog with variants, and a visual editor."
       ],
       "paragraphs": [
-        "QwickSite is an AI website builder for founders and teams in Egypt and MENA (QwickSite, 2026). Create a responsive Arabic or English business website, then edit and publish it without coding.",
-        "Need to sell online? The same ecommerce platform connects your storefront, products, checkout, and customer journey so you can launch and grow from one place (QwickSite, 2026)."
+        "QwickSite is an ecommerce website builder in Egypt for founders and teams. Create a responsive Arabic or English business website, then edit and publish it without coding.",
+        "Need to sell online? The same ecommerce platform connects your storefront, products, checkout, and customer journey so you can launch and grow from one place."
       ],
       "websiteBuilderLink": "Explore the website builder",
       "ecommerceLink": "Explore ecommerce",
-      "aboutLink": "About QwickSite"
+      "aboutLink": "About QwickSite",
+      "arabicLink": "Arabic website builder",
+      "storeBuilderLink": "Online store builder in Egypt"
     },
     "trust": {
-      "title": "Who trusts QwickSite with their store?",
-      "description": "Join thousands of companies that trust QwickSite to power their online presence."
+      "title": "Stores and brands built with QwickSite",
+      "description": "Merchants in Egypt and MENA use QwickSite for storefronts, catalogs, and checkout."
     },
     "testimonials": {
-      "title": "What do customers say about QwickSite?",
+      "title": "Selected stores on QwickSite",
+      "description": "These brands already run websites or stores on the platform.",
       "items": [
         {
-          "quote": "Launched my online store in 30 minutes. Made my first sale the same day!",
-          "author": "Sarah Chen",
-          "role": "Boutique Owner"
+          "name": "Color Play",
+          "detail": "Creative studio storefront"
         },
         {
-          "quote": "Finally, a website builder that actually works like they promise. Game changer!",
-          "author": "Mike Rodriguez",
-          "role": "Restaurant Owner"
+          "name": "11:11",
+          "detail": "Brand website"
         },
         {
-          "quote": "Migrated from Shopify in minutes. QwickSite is so much easier to use!",
-          "author": "Emily Johnson",
-          "role": "Fashion Designer"
+          "name": "Comfytix",
+          "detail": "Massage chairs store"
         }
       ]
+    },
+    "examples": {
+      "badge": "Live examples from QwickSite",
+      "title": "Storefront layouts you can launch with",
+      "description": "See storefront, catalog, checkout, and dashboard screens from QwickSite. Start from a proven layout, then edit the copy, products, and branding.",
+      "cta": "Start building free"
     },
     "benefits": {
       "title": "What do you need to sell online?",
@@ -83,7 +87,7 @@
           "features": [
             "AI website generation from a simple business description",
             "Drag-and-drop page and website builder with live preview",
-            "67+ components: banners, forms, galleries, reviews, FAQs, and more",
+            "Storefront components: banners, forms, galleries, reviews, FAQs, and more",
             "Shop, portfolio, wedding, events, and creator layout templates",
             "Theme gallery, custom domains, and Arabic-first RTL support"
           ]
@@ -125,15 +129,9 @@
       "title": "How did Comfytix launch with QwickSite?",
       "description": "See how Youssef used QwickSite to launch Comfytix, an online massage chairs store, and scale quickly.",
       "stats": [
-        {
-          "label": "Weeks to launch"
-        },
-        {
-          "label": "Revenue in 6 months"
-        },
-        {
-          "label": "Customer satisfaction"
-        }
+        { "value": "AR / EN", "label": "Storefront languages" },
+        { "value": "COD", "label": "Egypt checkout option" },
+        { "value": "No code", "label": "Visual store builder" }
       ],
       "cards": {
         "challenge": {
@@ -146,7 +144,7 @@
         },
         "results": {
           "title": "What results did Comfytix get?",
-          "body": "Within months, Comfytix built momentum with a conversion-focused website, stronger mobile experience, and SEO-friendly pages that attracted qualified shoppers."
+          "body": "Comfytix launched a conversion-focused storefront with product pages, a mobile layout, and SEO-ready pages that shoppers can browse and buy from."
         },
         "next": {
           "title": "What is Comfytix doing next?",
@@ -155,7 +153,7 @@
       },
       "cta": {
         "title": "Ready to write your success story?",
-        "description": "Join thousands of entrepreneurs who chose the faster, smarter way to build online.",
+        "description": "Start with the free plan, then upgrade when the store is ready for a custom domain.",
         "button": "Start Your Journey"
       }
     },
@@ -169,39 +167,39 @@
         },
         {
           "question": "How much does QwickSite cost?",
-          "answer": "We offer flexible pricing starting with a free forever plan. Paid plans start at {startingPrice} with advanced features, custom domains, and priority support (QwickSite, 2026). All plans include a 14-day money-back guarantee (QwickSite, 2026)."
+          "answer": "We offer flexible pricing starting with a free plan. Paid plans start at {startingPrice} with advanced features, custom domains, and priority support. New subscribers can request a full refund within 7 days of the first purchase. See the refund policy for details."
         },
         {
           "question": "Can I migrate from Shopify or WooCommerce?",
-          "answer": "Yes! Our seamless import tool can migrate your existing store, products, and customer data in minutes. We also provide free migration assistance to ensure nothing is lost in the process."
+          "answer": "QwickSite can sync products from Shopify or WooCommerce. For a full store move, contact support and we will help you plan the catalog, pages, and checkout setup."
         },
         {
           "question": "Is QwickSite scalable for growing businesses?",
-          "answer": "Absolutely. QwickSite is built for growth. Our infrastructure automatically scales with your traffic, and our e-commerce features handle everything from small shops to enterprise-level stores with thousands of products."
+          "answer": "Yes. You can start with a small catalog and grow into more products, variants, and orders from the same dashboard. Paid plans add higher limits, a custom domain, and advanced features."
         },
         {
           "question": "What kind of support do you provide?",
-          "answer": "We offer 24/7 chat support, comprehensive documentation, video tutorials, and free onboarding calls for paid plans. Our team is committed to your success every step of the way."
+          "answer": "Support is available in English and Arabic by WhatsApp, email, and phone. Paid plans also include onboarding help for domains, store setup, and commerce configuration."
         },
         {
           "question": "How fast will my website load?",
-          "answer": "Lightning fast! All QwickSite websites are automatically optimized for speed with global CDN, image optimization, and performance monitoring. Most sites load in under 2 seconds worldwide (QwickSite, 2026)."
+          "answer": "QwickSite storefronts are served as optimized pages with image compression and caching. Speed still depends on the content you publish, especially large images and third-party scripts."
         }
       ]
     },
     "finalCta": {
       "title": "How fast can your business go online?",
-      "description": "Stop losing customers to competitors with better websites. Join thousands of entrepreneurs who chose the faster, smarter way to build online.",
+      "description": "Launch an Arabic or English store, take orders, and manage products from one dashboard.",
       "features": [
         "AI generates your site in 30 seconds",
         "Built-in e-commerce & payment processing",
         "Drag-and-drop editor (no coding)",
         "Mobile-responsive & SEO optimized",
-        "24/7 support & free migration"
+        "Support in English and Arabic"
       ],
       "primaryButton": "Start Free & Launch Your Store Today",
-      "secondaryButton": "Book a Demo",
-      "trustLine1": "✨ No credit card required • 14-day money-back guarantee",
+      "secondaryButton": "Talk to Support",
+      "trustLine1": "No credit card required · 7-day refund for new subscribers",
       "trustLine2": "Start with our free plan, upgrade only when you're ready to grow"
     }
   },
@@ -229,6 +227,13 @@
     "documentation": "Documentation",
     "apiReference": "API Reference",
     "status": "Status",
+    "solutions": "Solutions",
+    "storeBuilderEgypt": "Store builder in Egypt",
+    "arabicBuilder": "Arabic website builder",
+    "ecommerceEgypt": "Ecommerce platform Egypt",
+    "instagramWhatsapp": "Sell on Instagram & WhatsApp",
+    "vsShopify": "QwickSite vs Shopify",
+    "vsZid": "QwickSite vs Zid",
     "privacy": "Privacy",
     "terms": "Terms",
     "delivery": "Delivery",
@@ -237,10 +242,10 @@
     "licenses": "Licenses"
   },
   "featuresPage": {
-    "seoTitle": "QwickSite Features: AI Website & Store Builder",
+    "seoTitle": "AI Store Builder Features for Egypt | QwickSite",
     "badge": "Features",
-    "title": "Build stunning websites effortlessly",
-    "description": "QwickSite can create and optimize high-converting websites from simple prompts and visual editing workflows.",
+    "title": "AI website and store builder features",
+    "description": "Build an Arabic or English website or online store with AI generation, a visual editor, checkout, WhatsApp selling, and SEO-ready pages.",
     "searchPlaceholder": "How can QwickSite help you today?",
     "chip1": "Showcase my photography portfolio",
     "chip2": "Launch an online shop for handmade goods",
@@ -402,7 +407,7 @@
     }
   },
   "pricingPage": {
-    "seoTitle": "QwickSite Pricing & Plans: Start Free",
+    "seoTitle": "QwickSite Pricing: Free Online Store Plan",
     "badge": "MENA-First Pricing",
     "titlePrefix": "Tiered plans built for",
     "titleHighlight": "local growth",

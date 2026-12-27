@@ -89,7 +89,7 @@ export default async function PartnersPage({ params }: { params: Promise<{ local
       <Header />
       <Breadcrumbs items={breadcrumbs} />
 
-      <main className="pb-20">
+      <main id="main-content" className="pb-20">
         {/* Hero */}
         <section className="container pt-8 md:pt-14">
           <div className="max-w-3xl mx-auto text-center space-y-6">

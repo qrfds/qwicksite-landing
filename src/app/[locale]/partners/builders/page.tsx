@@ -65,7 +65,7 @@ export default async function BuildersPage({ params }: { params: Promise<{ local
       <Header />
       <Breadcrumbs items={breadcrumbs} />
 
-      <main className="pb-20">
+      <main id="main-content" className="pb-20">
         <section className="container pt-8 md:pt-14">
           <div className="max-w-3xl mx-auto space-y-5">
             <Badge variant="outline" className="px-3 py-1 text-sm bg-card/40 border-primary/30">

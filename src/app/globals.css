@@ -730,6 +730,23 @@ body {
   }
 }
 
+.skip-to-content {
+  position: absolute;
+  left: 1rem;
+  top: -3rem;
+  z-index: 100;
+  border-radius: 0.5rem;
+  background: var(--primary);
+  color: var(--primary-foreground);
+  padding: 0.5rem 0.85rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.skip-to-content:focus {
+  top: 1rem;
+}
+
 /* Typing cursor blink */
 @keyframes blink {
   0%, 100% { opacity: 1; }
