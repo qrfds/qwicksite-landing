@@ -11,6 +11,7 @@ const fixedPaths = [
   "/support",
   "/partners",
   "/partners/builders",
+  "/challenge",
   "/blog",
   "/privacy",
   "/terms",
