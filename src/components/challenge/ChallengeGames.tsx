@@ -1,14 +1,15 @@
 "use client";
 
 import { useState } from "react";
+import styles from "./challenge.module.css";
 import { challengeRegister } from "./links";
 import { trackChallenge } from "./track";
 
 type Props = { ar: boolean };
 
 const button =
-  "min-h-11 cursor-pointer rounded-full font-bold transition focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#47c8e0]";
-const gold = `${button} inline-flex items-center justify-center bg-gradient-to-b from-[#ffe29a] to-[#ffbe2e] px-7 py-3 text-[#1b1204] hover:brightness-105`;
+  "min-h-11 cursor-pointer rounded-full font-bold transition focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#dcb768]";
+const gold = `${button} ${styles.cta}`;
 
 /** A soap, not the candle used in the Facebook contest, so the page never gives that answer away. */
 const PRICE = 100;
@@ -27,7 +28,7 @@ function PriceGame({ ar }: Props) {
         : t("Higher than the formula. Good if your finish earns it.", "أعلى من المعادلة. حلو لو التشطيب يستاهل.");
 
   return (
-    <div className="rounded-3xl border border-white/15 bg-white/[0.06] p-6 sm:p-8">
+    <div className={`${styles.panel} p-6 sm:p-8`}>
       <h3 className="text-2xl font-bold">{t("Game 1: price the soap", "اللعبة ١: سعّروا الصابونة")}</h3>
       <dl className="mt-5 grid grid-cols-3 gap-3 text-center">
         {[
@@ -35,15 +36,15 @@ function PriceGame({ ar }: Props) {
           [t("Packaging", "تغليف"), 10],
           [t("1 hour", "ساعة شغل"), 40],
         ].map(([label, value]) => (
-          <div key={label} className="rounded-2xl bg-white/10 py-3">
-            <dt className="text-sm text-[#cfeaf6]">{label}</dt>
+          <div key={label} className="rounded-2xl border border-[#dcb768]/25 bg-black/25 py-4">
+            <dt className="text-sm text-[#aeb9c9]">{label}</dt>
             <dd className="text-3xl font-black tabular-nums">{num(Number(value))}</dd>
           </div>
         ))}
       </dl>
       <label htmlFor="soap-price" className="mt-6 flex items-baseline justify-between gap-4">
         <span>{t("Your price (EGP)", "السعر بالجنيه")}</span>
-        <output className="text-4xl font-black tabular-nums text-[#ffcf5c]">{num(guess)}</output>
+        <output className="text-4xl font-black tabular-nums text-[#e8cb85]">{num(guess)}</output>
       </label>
       <input
         id="soap-price"
@@ -56,7 +57,7 @@ function PriceGame({ ar }: Props) {
           setGuess(Number(e.target.value));
           setShown(false);
         }}
-        className="mt-2 h-11 w-full accent-[#ffcf5c]"
+        className="mt-2 h-11 w-full accent-[#e8cb85]"
       />
       <button type="button" className={`${gold} mt-3 w-full`} onClick={() => {
         setShown(true);
@@ -68,10 +69,10 @@ function PriceGame({ ar }: Props) {
         {shown && (
           <p className="leading-relaxed">
             <strong className="block text-lg">{verdict}</strong>
-            <span className="text-[#cfeaf6]">
+            <span className="text-[#aeb9c9]">
               {t("(25 + 10 + 40) plus 30% profit is about 100.", "(٢٥ + ١٠ + ٤٠) وفوقهم ٣٠٪ ربح = حوالي ١٠٠ جنيه.")}
             </span>
-            <a className="mt-2 flex min-h-11 items-center font-bold text-[#ffcf5c] underline underline-offset-4" href={challengeRegister} data-track="price_game">
+            <a className="mt-2 flex min-h-11 items-center font-bold text-[#e8cb85] underline underline-offset-4" href={challengeRegister} data-track="price_game">
               {t("Now put your own price in your own store", "حطوا سعركم في متجركم")}
             </a>
           </p>
@@ -96,9 +97,9 @@ function BoardGame({ ar }: Props) {
   const card = picked === null ? null : squares[picked];
 
   return (
-    <div className="rounded-3xl border border-white/15 bg-white/[0.06] p-6 sm:p-8">
+    <div className={`${styles.panel} p-6 sm:p-8`}>
       <h3 className="text-2xl font-bold">{t("Game 2: where are you stuck?", "اللعبة ٢: واقفين فين؟")}</h3>
-      <p className="mt-2 text-[#cfeaf6]">{t("Tap your square and take its escape card.", "دوسوا على الخانة وخدوا كارت الهروب.")}</p>
+      <p className="mt-2 text-[#aeb9c9]">{t("Tap your square and take its escape card.", "دوسوا على الخانة وخدوا كارت الهروب.")}</p>
       <div className="mt-5 grid grid-cols-2 gap-3">
         {squares.map((s, i) => (
           <button
@@ -110,7 +111,7 @@ function BoardGame({ ar }: Props) {
               trackChallenge("game_board", { square: s.en });
             }}
             className={`${button} flex min-h-20 items-center justify-center rounded-2xl px-3 text-center ${
-              picked === i ? "bg-[#47c8e0] text-[#04121f]" : "bg-white text-[#0a1c30] hover:bg-[#d7f4fa]"
+              picked === i ? "border border-[#fbf0cd] bg-gradient-to-b from-[#fbf0cd] to-[#dcb768] text-[#221703]" : "border border-[#dcb768]/30 bg-white/[0.04] text-[#f5f0e4] hover:border-[#dcb768]/70 hover:bg-white/[0.08]"
             }`}
           >
             {t(s.en, s.ar)}
@@ -119,9 +120,9 @@ function BoardGame({ ar }: Props) {
       </div>
       <div aria-live="polite" className="mt-4 min-h-32">
         {card && (
-          <div className="rounded-2xl border-2 border-dashed border-[#ffcf5c] p-4">
+          <div className="rounded-2xl border-2 border-dashed border-[#e8cb85] p-4">
             <p className="text-lg font-bold">{t(card.tipEn, card.tipAr)}</p>
-            <a className="mt-2 inline-flex min-h-11 items-center font-bold text-[#ffcf5c] underline underline-offset-4" href={challengeRegister} data-track="board_game">
+            <a className="mt-2 inline-flex min-h-11 items-center font-bold text-[#e8cb85] underline underline-offset-4" href={challengeRegister} data-track="board_game">
               {t("Do it now in your own free store", "طبّقوها دلوقتي في متجركم المجاني")}
             </a>
           </div>
