@@ -1,18 +1,53 @@
 import type { AppLocale } from "@/i18n/routing";
+import { postsBatch01 } from "@/lib/blog/posts-01";
+import { postsBatch02 } from "@/lib/blog/posts-02";
+import { postsBatch03 } from "@/lib/blog/posts-03";
+import { postsBatch04 } from "@/lib/blog/posts-04";
+import { postsBatch05 } from "@/lib/blog/posts-05";
+
+/**
+ * Blog articles. Paragraphs, bullets, steps, table cells, takeaways and FAQ
+ * answers may hold inline links written as [label](/path): internal paths
+ * without the locale prefix (the article page adds it), or https URLs.
+ */
+export type BlogPostTable = {
+  caption?: string;
+  headers: string[];
+  rows: string[][];
+};
 
 export type BlogPostSection = {
   title: string;
   paragraphs: string[];
   bullets?: string[];
+  /** Numbered steps, rendered as an ordered list after the paragraphs. */
+  steps?: string[];
+  table?: BlogPostTable;
 };
 
 export type BlogPostContent = {
+  /** The H1, in the buyer's own words. */
   title: string;
+  /** Optional <title> text (query first, ≤ 50 characters); " | QwickSite" is appended. */
+  seoTitle?: string;
   description: string;
+  /** Answer-first opening: the direct answer in the first two sentences. */
   introduction: string;
+  /** 3–5 self-contained facts shown in a summary box under the introduction. */
+  keyTakeaways?: string[];
   sections: BlogPostSection[];
   faqs?: Array<{ question: string; answer: string }>;
+  /** Search phrases the article targets; emitted as BlogPosting keywords. */
+  keywords?: string[];
 };
+
+export type BlogCategory =
+  | "social-selling"
+  | "payments-operations"
+  | "build-design"
+  | "pricing-choosing"
+  | "growth-marketing"
+  | "services";
 
 export type BlogPost = {
   slug: string;
@@ -21,16 +56,25 @@ export type BlogPost = {
   dateModified: string;
   authorName: string;
   authorUrl?: string;
+  category?: BlogCategory;
+  /** Slugs of related articles, shown as "Read next" links. */
+  relatedSlugs?: string[];
+  /**
+   * Set while the article describes a feature that is not live for merchants
+   * yet. Held articles are left out of every route, the sitemap and llms.txt.
+   */
+  hold?: { reason: string };
   content: Record<AppLocale, BlogPostContent>;
 };
 
-export const blogPosts: BlogPost[] = [
+const originalPosts: BlogPost[] = [
   {
     slug: "how-to-sell-online-in-egypt",
     image: "/images/qwicksite-ecommerce-platform-product-grid.webp",
     datePublished: "2026-12-27",
     dateModified: "2026-12-27",
     authorName: "QwickSite Team",
+    category: "pricing-choosing",
     content: {
       en: {
         title: "How to sell online in Egypt",
@@ -144,6 +188,7 @@ export const blogPosts: BlogPost[] = [
     datePublished: "2026-12-27",
     dateModified: "2026-12-27",
     authorName: "QwickSite Team",
+    category: "build-design",
     content: {
       en: {
         title: "Arabic online store and RTL website builder",
@@ -233,6 +278,7 @@ export const blogPosts: BlogPost[] = [
     datePublished: "2026-12-27",
     dateModified: "2026-12-27",
     authorName: "QwickSite Team",
+    category: "payments-operations",
     content: {
       en: {
         title: "Cash on delivery for online stores in Egypt",
@@ -316,10 +362,47 @@ export const blogPosts: BlogPost[] = [
   },
 ];
 
+/** Every article in the repository, held and scheduled ones included. */
+export const allBlogPosts: BlogPost[] = [
+  ...originalPosts,
+  ...postsBatch01,
+  ...postsBatch02,
+  ...postsBatch03,
+  ...postsBatch04,
+  ...postsBatch05,
+];
+
+/** Build-time date (YYYY-MM-DD, UTC). Static pages pick up scheduled posts on the next deploy. */
+const buildDay = new Date().toISOString().slice(0, 10);
+
+export function isBlogPostLive(post: BlogPost) {
+  return !post.hold && post.datePublished <= buildDay;
+}
+
+/** Articles that are live on the site, newest first. */
+export const blogPosts: BlogPost[] = allBlogPosts
+  .filter(isBlogPostLive)
+  .sort((a, b) => b.datePublished.localeCompare(a.datePublished));
+
 export const BLOG_PAGE_SIZE = 9;
 
 export function getBlogPost(slug: string) {
   return blogPosts.find((post) => post.slug === slug);
+}
+
+export function getRelatedBlogPosts(post: BlogPost, limit = 3) {
+  const related = (post.relatedSlugs ?? [])
+    .map((slug) => getBlogPost(slug))
+    .filter((candidate): candidate is BlogPost => Boolean(candidate));
+  if (related.length < limit && post.category) {
+    for (const candidate of blogPosts) {
+      if (related.length >= limit) break;
+      if (candidate.slug !== post.slug && candidate.category === post.category && !related.includes(candidate)) {
+        related.push(candidate);
+      }
+    }
+  }
+  return related.slice(0, limit);
 }
 
 export function getBlogPageCount() {

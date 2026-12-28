@@ -380,6 +380,9 @@ export function createBlogPostingSchema({
   dateModified,
   authorName,
   authorUrl,
+  keywords,
+  articleSection,
+  wordCount,
 }: {
   locale: AppLocale;
   slug: string;
@@ -390,6 +393,9 @@ export function createBlogPostingSchema({
   dateModified: string;
   authorName: string;
   authorUrl?: string;
+  keywords?: string[];
+  articleSection?: string;
+  wordCount?: number;
 }): JsonLdNode {
   const path = `/blog/${slug}`;
   const url = absoluteUrl(localizedPath(locale, path));
@@ -414,5 +420,11 @@ export function createBlogPostingSchema({
     publisher: {
       "@id": ORGANIZATION_ID,
     },
+    about: {
+      "@id": SOFTWARE_ID,
+    },
+    ...(keywords?.length ? { keywords: keywords.join(", ") } : {}),
+    ...(articleSection ? { articleSection } : {}),
+    ...(wordCount ? { wordCount } : {}),
   };
 }

@@ -1,5 +1,18 @@
 import { getStartingPriceText } from "@/lib/public-plans";
 import { SITE_URL } from "@/lib/seo";
+import { blogPosts } from "@/lib/blog-posts";
+
+const stripLinks = (text: string) => text.replace(/\[([^\]]+)\]\([^)\s]+\)/g, "$1");
+
+function blogIndex(locale: "en" | "ar", withSummary = false) {
+  return blogPosts
+    .map((post) => {
+      const content = post.content[locale];
+      const line = `- [${content.title}](${SITE_URL}/${locale}/blog/${post.slug})`;
+      return withSummary ? `${line}: ${stripLinks(content.description)}` : line;
+    })
+    .join("\n");
+}
 
 const plainTextHeaders = {
   "Content-Type": "text/plain; charset=utf-8",
@@ -31,7 +44,7 @@ export function llmsTxt() {
 - [Ecommerce platform Egypt](${SITE_URL}/en/ecommerce-platform-egypt): Catalog, checkout, and order operations for Egypt.
 - [Arabic website builder](${SITE_URL}/en/arabic-website-builder): Arabic-first and bilingual storefronts.
 - [Sell on Instagram and WhatsApp](${SITE_URL}/en/sell-on-instagram-and-whatsapp): Social selling connected to the store catalog.
-- [Blog](${SITE_URL}/en/blog): Guides for selling online in Egypt, Arabic stores, and cash on delivery.
+- [Blog](${SITE_URL}/en/blog): Guides for Egyptian and MENA merchants: selling on Instagram, payments and cash on delivery, shipping, building a store with AI, costs, and growth.
 
 ## Company and help
 
@@ -57,6 +70,14 @@ export function llmsTxt() {
 - [Arabic store builder in Egypt](${SITE_URL}/ar/online-store-builder-egypt): Arabic page for launching an online store in Egypt.
 - [Arabic website builder](${SITE_URL}/ar/arabic-website-builder): Arabic page for RTL and bilingual storefronts.
 - [Arabic blog](${SITE_URL}/ar/blog): Arabic guides for selling online in Egypt.
+
+## Guides (English)
+
+${blogIndex("en")}
+
+## Guides (Arabic)
+
+${blogIndex("ar")}
 
 ## Discovery
 
@@ -108,6 +129,14 @@ The QwickSite Team publishes this site for QRFDS, 17 Abbas El Akkad, Nasr City, 
 - About: ${SITE_URL}/en/about
 - Support: ${SITE_URL}/en/support
 - Arabic overview: ${SITE_URL}/ar
+
+## Guides for merchants
+
+${blogIndex("en", true)}
+
+## أدلة بالعربية
+
+${blogIndex("ar", true)}
 `;
 }
 
