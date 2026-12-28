@@ -4,8 +4,8 @@ export const postsBatch02: BlogPost[] = [
   {
     slug: "tiktok-shop-vs-own-website-egypt",
     image: "/images/qwicksite-ai-website-builder-social-card.webp",
-    datePublished: "2026-12-28",
-    dateModified: "2026-12-28",
+    datePublished: "2027-01-18",
+    dateModified: "2027-01-18",
     authorName: "QwickSite Team",
     category: "social-selling",
     relatedSlugs: [
@@ -251,8 +251,8 @@ export const postsBatch02: BlogPost[] = [
   {
     slug: "handmade-brand-website-without-developer",
     image: "/images/qwicksite-portfolio-website-builder-example.webp",
-    datePublished: "2026-12-28",
-    dateModified: "2026-12-28",
+    datePublished: "2027-01-11",
+    dateModified: "2027-01-11",
     authorName: "QwickSite Team",
     category: "social-selling",
     relatedSlugs: [
@@ -755,8 +755,8 @@ export const postsBatch02: BlogPost[] = [
   {
     slug: "reduce-cash-on-delivery-returns",
     image: "/images/qwicksite-analytics-dashboard-example.webp",
-    datePublished: "2026-12-28",
-    dateModified: "2026-12-28",
+    datePublished: "2027-01-11",
+    dateModified: "2027-01-11",
     authorName: "QwickSite Team",
     category: "payments-operations",
     relatedSlugs: [
@@ -1013,8 +1013,8 @@ export const postsBatch02: BlogPost[] = [
   {
     slug: "shipping-rates-by-governorate-egypt",
     image: "/images/qwicksite-ai-website-builder-dashboard.webp",
-    datePublished: "2026-12-28",
-    dateModified: "2026-12-28",
+    datePublished: "2027-01-11",
+    dateModified: "2027-01-11",
     authorName: "QwickSite Team",
     category: "payments-operations",
     relatedSlugs: [
@@ -1259,8 +1259,8 @@ export const postsBatch02: BlogPost[] = [
   {
     slug: "vat-tax-settings-online-store-egypt",
     image: "/images/qwicksite-ecommerce-pricing-page-example.webp",
-    datePublished: "2026-12-28",
-    dateModified: "2026-12-28",
+    datePublished: "2027-02-01",
+    dateModified: "2027-02-01",
     authorName: "QwickSite Team",
     category: "payments-operations",
     relatedSlugs: [
@@ -1496,8 +1496,8 @@ export const postsBatch02: BlogPost[] = [
   {
     slug: "card-payments-online-store-egypt",
     image: "/images/qwicksite-customer-profile-page-example.webp",
-    datePublished: "2026-12-28",
-    dateModified: "2026-12-28",
+    datePublished: "2027-01-11",
+    dateModified: "2027-01-11",
     authorName: "QwickSite Team",
     category: "payments-operations",
     relatedSlugs: [
@@ -1752,8 +1752,8 @@ export const postsBatch02: BlogPost[] = [
   {
     slug: "manage-online-store-orders",
     image: "/images/qwicksite-business-website-dashboard.webp",
-    datePublished: "2026-12-28",
-    dateModified: "2026-12-28",
+    datePublished: "2027-01-25",
+    dateModified: "2027-01-25",
     authorName: "QwickSite Team",
     category: "payments-operations",
     relatedSlugs: [
@@ -2007,8 +2007,8 @@ export const postsBatch02: BlogPost[] = [
   {
     slug: "discount-codes-online-store",
     image: "/images/qwicksite-emerald-lens-product-preview.webp",
-    datePublished: "2026-12-28",
-    dateModified: "2026-12-28",
+    datePublished: "2027-02-01",
+    dateModified: "2027-02-01",
     authorName: "QwickSite Team",
     category: "payments-operations",
     relatedSlugs: [
@@ -2262,8 +2262,8 @@ export const postsBatch02: BlogPost[] = [
   {
     slug: "product-variants-sizes-colors",
     image: "/images/qwicksite-ecommerce-platform-product-grid.webp",
-    datePublished: "2026-12-28",
-    dateModified: "2026-12-28",
+    datePublished: "2027-02-01",
+    dateModified: "2027-02-01",
     authorName: "QwickSite Team",
     category: "payments-operations",
     relatedSlugs: [

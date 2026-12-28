@@ -18,6 +18,10 @@ Every article has an Arabic and an English version, because the site serves each
 - 3–6 inline internal links: a money page, `/pricing`, related posts.
 - BlogPosting schema with keywords and section; Breadcrumb and WebPage schema; listed in the sitemap and `llms.txt`.
 
+## Publishing schedule
+
+Owner's choice (28 Dec 2026): about 10 strongest articles now, then 4 a week. Live 2026-12-28: articles 1, 2, 3, 4, 13, 23, 33, 34, 36, 37. Then 4 every Monday from 4 Jan to 1 Mar 2027; each article's date is its `datePublished`. Articles go live at 00:00 UTC on their date and the blog pages regenerate hourly, so no deploy is needed.
+
 ## Held articles
 
 Four articles describe features that are built but not live for merchants (Instagram DM engine and Instagram import wait on Meta; WhatsApp import untested with a real phone). They are written and in the code with `hold`, which keeps them out of the site, sitemap and `llms.txt` until the feature is live.

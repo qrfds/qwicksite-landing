@@ -10,7 +10,7 @@ import { Button } from "@/components/ui/button";
 import { Link } from "@/i18n/navigation";
 import { routing, type AppLocale } from "@/i18n/routing";
 import { RichText, stripInlineLinks } from "@/components/blog/RichText";
-import { blogPosts, getBlogPost, getRelatedBlogPosts } from "@/lib/blog-posts";
+import { getBlogPost, getLiveBlogPosts, getRelatedBlogPosts } from "@/lib/blog-posts";
 import {
   absoluteUrl,
   createBlogPostingSchema,
@@ -21,13 +21,16 @@ import {
   localizedPath,
 } from "@/lib/seo";
 
+// Scheduled articles go live when the page regenerates (hourly).
+export const revalidate = 3600;
+
 function resolveLocale(locale: string): AppLocale {
   return locale === "ar" ? "ar" : "en";
 }
 
 export function generateStaticParams() {
   return routing.locales.flatMap((locale) =>
-    blogPosts.map((post) => ({ locale, articleSlug: post.slug })),
+    getLiveBlogPosts().map((post) => ({ locale, articleSlug: post.slug })),
   );
 }
 

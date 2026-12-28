@@ -1590,8 +1590,8 @@ export const postsBatch01: BlogPost[] = [
   {
     slug: "whatsapp-ordering-for-small-shops",
     image: "/images/qwicksite-customer-profile-page-example.webp",
-    datePublished: "2026-12-28",
-    dateModified: "2026-12-28",
+    datePublished: "2027-01-04",
+    dateModified: "2027-01-04",
     authorName: "QwickSite Team",
     category: "social-selling",
     relatedSlugs: [
@@ -1869,8 +1869,8 @@ export const postsBatch01: BlogPost[] = [
   {
     slug: "link-in-bio-online-store",
     image: "/images/qwicksite-emerald-lens-product-preview.webp",
-    datePublished: "2026-12-28",
-    dateModified: "2026-12-28",
+    datePublished: "2027-01-04",
+    dateModified: "2027-01-04",
     authorName: "QwickSite Team",
     category: "social-selling",
     relatedSlugs: [

@@ -1,11 +1,11 @@
 import { getStartingPriceText } from "@/lib/public-plans";
 import { SITE_URL } from "@/lib/seo";
-import { blogPosts } from "@/lib/blog-posts";
+import { getLiveBlogPosts } from "@/lib/blog-posts";
 
 const stripLinks = (text: string) => text.replace(/\[([^\]]+)\]\([^)\s]+\)/g, "$1");
 
 function blogIndex(locale: "en" | "ar", withSummary = false) {
-  return blogPosts
+  return getLiveBlogPosts()
     .map((post) => {
       const content = post.content[locale];
       const line = `- [${content.title}](${SITE_URL}/${locale}/blog/${post.slug})`;

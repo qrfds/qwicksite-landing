@@ -4,8 +4,8 @@ export const postsBatch04: BlogPost[] = [
   {
     slug: "bilingual-arabic-english-store",
     image: "/images/qwicksite-ai-website-builder-marketing-site.webp",
-    datePublished: "2026-12-28",
-    dateModified: "2026-12-28",
+    datePublished: "2027-01-25",
+    dateModified: "2027-01-25",
     authorName: "QwickSite Team",
     category: "build-design",
     relatedSlugs: [
@@ -268,8 +268,8 @@ export const postsBatch04: BlogPost[] = [
   {
     slug: "manage-multiple-client-websites",
     image: "/images/qwicksite-business-website-dashboard.webp",
-    datePublished: "2026-12-28",
-    dateModified: "2026-12-28",
+    datePublished: "2027-02-15",
+    dateModified: "2027-02-15",
     authorName: "QwickSite Team",
     category: "build-design",
     relatedSlugs: [
@@ -1057,8 +1057,8 @@ export const postsBatch04: BlogPost[] = [
   {
     slug: "online-store-billed-in-egyptian-pounds",
     image: "/images/qwicksite-online-store-checkout-example.webp",
-    datePublished: "2026-12-28",
-    dateModified: "2026-12-28",
+    datePublished: "2027-01-04",
+    dateModified: "2027-01-04",
     authorName: "QwickSite Team",
     category: "pricing-choosing",
     relatedSlugs: [
@@ -1860,8 +1860,8 @@ export const postsBatch04: BlogPost[] = [
   {
     slug: "reliable-ecommerce-platform-egypt",
     image: "/images/qwicksite-portfolio-website-builder-example.webp",
-    datePublished: "2026-12-28",
-    dateModified: "2026-12-28",
+    datePublished: "2027-01-04",
+    dateModified: "2027-01-04",
     authorName: "QwickSite Team",
     category: "pricing-choosing",
     relatedSlugs: [
@@ -2119,8 +2119,8 @@ export const postsBatch04: BlogPost[] = [
   {
     slug: "sell-to-gulf-customers-from-egypt",
     image: "/images/qwicksite-emerald-lens-product-preview.webp",
-    datePublished: "2026-12-28",
-    dateModified: "2026-12-28",
+    datePublished: "2027-01-18",
+    dateModified: "2027-01-18",
     authorName: "QwickSite Team",
     category: "pricing-choosing",
     relatedSlugs: [
@@ -2394,8 +2394,8 @@ export const postsBatch04: BlogPost[] = [
   {
     slug: "online-store-launch-checklist",
     image: "/images/qwicksite-warm-brown-lens-product-preview.webp",
-    datePublished: "2026-12-28",
-    dateModified: "2026-12-28",
+    datePublished: "2027-01-18",
+    dateModified: "2027-01-18",
     authorName: "QwickSite Team",
     category: "pricing-choosing",
     relatedSlugs: [

@@ -4,8 +4,8 @@ export const postsBatch05: BlogPost[] = [
   {
     slug: "online-store-seo-egypt",
     image: "/images/qwicksite-ecommerce-platform-product-grid.webp",
-    datePublished: "2026-12-28",
-    dateModified: "2026-12-28",
+    datePublished: "2027-01-25",
+    dateModified: "2027-01-25",
     authorName: "QwickSite Team",
     category: "growth-marketing",
     relatedSlugs: [
@@ -271,8 +271,8 @@ export const postsBatch05: BlogPost[] = [
   {
     slug: "get-your-store-recommended-by-ai",
     image: "/images/qwicksite-ai-website-builder-marketing-site.webp",
-    datePublished: "2026-12-28",
-    dateModified: "2026-12-28",
+    datePublished: "2027-01-25",
+    dateModified: "2027-01-25",
     authorName: "QwickSite Team",
     category: "growth-marketing",
     relatedSlugs: [
@@ -532,8 +532,8 @@ export const postsBatch05: BlogPost[] = [
   {
     slug: "blog-for-online-store",
     image: "/images/qwicksite-website-builder-blog-layout.webp",
-    datePublished: "2026-12-28",
-    dateModified: "2026-12-28",
+    datePublished: "2027-02-22",
+    dateModified: "2027-02-22",
     authorName: "QwickSite Team",
     category: "growth-marketing",
     relatedSlugs: [
@@ -801,8 +801,8 @@ export const postsBatch05: BlogPost[] = [
   {
     slug: "meta-pixel-google-analytics-store",
     image: "/images/qwicksite-analytics-dashboard-example.webp",
-    datePublished: "2026-12-28",
-    dateModified: "2026-12-28",
+    datePublished: "2027-02-22",
+    dateModified: "2027-02-22",
     authorName: "QwickSite Team",
     category: "growth-marketing",
     relatedSlugs: [
@@ -1056,8 +1056,8 @@ export const postsBatch05: BlogPost[] = [
   {
     slug: "utm-links-for-social-traffic",
     image: "/images/qwicksite-ai-website-builder-social-card.webp",
-    datePublished: "2026-12-28",
-    dateModified: "2026-12-28",
+    datePublished: "2027-02-22",
+    dateModified: "2027-02-22",
     authorName: "QwickSite Team",
     category: "growth-marketing",
     relatedSlugs: [
@@ -1323,8 +1323,8 @@ export const postsBatch05: BlogPost[] = [
   {
     slug: "ab-testing-online-store",
     image: "/images/qwicksite-ecommerce-pricing-page-example.webp",
-    datePublished: "2026-12-28",
-    dateModified: "2026-12-28",
+    datePublished: "2027-02-22",
+    dateModified: "2027-02-22",
     authorName: "QwickSite Team",
     category: "growth-marketing",
     relatedSlugs: [
@@ -1582,8 +1582,8 @@ export const postsBatch05: BlogPost[] = [
   {
     slug: "ai-shop-assistant-for-merchants",
     image: "/images/qwicksite-ai-website-builder-dashboard.webp",
-    datePublished: "2026-12-28",
-    dateModified: "2026-12-28",
+    datePublished: "2027-03-01",
+    dateModified: "2027-03-01",
     authorName: "QwickSite Team",
     category: "growth-marketing",
     relatedSlugs: [
@@ -1861,8 +1861,8 @@ export const postsBatch05: BlogPost[] = [
   {
     slug: "online-store-team-roles",
     image: "/images/qwicksite-business-website-dashboard.webp",
-    datePublished: "2026-12-28",
-    dateModified: "2026-12-28",
+    datePublished: "2027-03-01",
+    dateModified: "2027-03-01",
     authorName: "QwickSite Team",
     category: "growth-marketing",
     relatedSlugs: [
@@ -2128,8 +2128,8 @@ export const postsBatch05: BlogPost[] = [
   {
     slug: "custom-order-form",
     image: "/images/qwicksite-emerald-lens-product-preview.webp",
-    datePublished: "2026-12-28",
-    dateModified: "2026-12-28",
+    datePublished: "2027-03-01",
+    dateModified: "2027-03-01",
     authorName: "QwickSite Team",
     category: "growth-marketing",
     relatedSlugs: [
@@ -2395,8 +2395,8 @@ export const postsBatch05: BlogPost[] = [
   {
     slug: "booking-website-for-services",
     image: "/images/qwicksite-customer-profile-page-example.webp",
-    datePublished: "2026-12-28",
-    dateModified: "2026-12-28",
+    datePublished: "2027-03-01",
+    dateModified: "2027-03-01",
     authorName: "QwickSite Team",
     category: "services",
     relatedSlugs: [

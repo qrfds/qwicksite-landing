@@ -372,30 +372,40 @@ export const allBlogPosts: BlogPost[] = [
   ...postsBatch05,
 ];
 
-/** Build-time date (YYYY-MM-DD, UTC). Static pages pick up scheduled posts on the next deploy. */
-const buildDay = new Date().toISOString().slice(0, 10);
-
-export function isBlogPostLive(post: BlogPost) {
-  return !post.hold && post.datePublished <= buildDay;
+/** Today's date as YYYY-MM-DD (UTC): an article goes live at 00:00 UTC on its datePublished. */
+function todayUtc() {
+  return new Date().toISOString().slice(0, 10);
 }
 
-/** Articles that are live on the site, newest first. */
-export const blogPosts: BlogPost[] = allBlogPosts
-  .filter(isBlogPostLive)
-  .sort((a, b) => b.datePublished.localeCompare(a.datePublished));
+export function isBlogPostLive(post: BlogPost, day = todayUtc()) {
+  return !post.hold && post.datePublished <= day;
+}
+
+/**
+ * Articles live today, newest first. Evaluated on every render, so scheduled
+ * articles appear when the blog routes and the sitemap regenerate (hourly,
+ * `revalidate = 3600` on each), without a new deploy.
+ */
+export function getLiveBlogPosts(): BlogPost[] {
+  const day = todayUtc();
+  return allBlogPosts
+    .filter((post) => isBlogPostLive(post, day))
+    .sort((a, b) => b.datePublished.localeCompare(a.datePublished));
+}
 
 export const BLOG_PAGE_SIZE = 9;
 
 export function getBlogPost(slug: string) {
-  return blogPosts.find((post) => post.slug === slug);
+  return getLiveBlogPosts().find((post) => post.slug === slug);
 }
 
 export function getRelatedBlogPosts(post: BlogPost, limit = 3) {
+  const live = getLiveBlogPosts();
   const related = (post.relatedSlugs ?? [])
-    .map((slug) => getBlogPost(slug))
+    .map((slug) => live.find((candidate) => candidate.slug === slug))
     .filter((candidate): candidate is BlogPost => Boolean(candidate));
   if (related.length < limit && post.category) {
-    for (const candidate of blogPosts) {
+    for (const candidate of live) {
       if (related.length >= limit) break;
       if (candidate.slug !== post.slug && candidate.category === post.category && !related.includes(candidate)) {
         related.push(candidate);
@@ -406,10 +416,10 @@ export function getRelatedBlogPosts(post: BlogPost, limit = 3) {
 }
 
 export function getBlogPageCount() {
-  return Math.max(1, Math.ceil(blogPosts.length / BLOG_PAGE_SIZE));
+  return Math.max(1, Math.ceil(getLiveBlogPosts().length / BLOG_PAGE_SIZE));
 }
 
 export function getBlogPage(page: number) {
   const start = (page - 1) * BLOG_PAGE_SIZE;
-  return blogPosts.slice(start, start + BLOG_PAGE_SIZE);
+  return getLiveBlogPosts().slice(start, start + BLOG_PAGE_SIZE);
 }

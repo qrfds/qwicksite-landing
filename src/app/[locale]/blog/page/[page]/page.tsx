@@ -16,6 +16,9 @@ import {
   createWebPageSchema,
 } from "@/lib/seo";
 
+// New scheduled articles appear when the page regenerates (hourly).
+export const revalidate = 3600;
+
 function resolveLocale(locale: string): AppLocale {
   return locale === "ar" ? "ar" : "en";
 }

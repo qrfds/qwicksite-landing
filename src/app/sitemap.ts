@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 import { routing } from "@/i18n/routing";
-import { blogPosts, getBlogPageCount } from "@/lib/blog-posts";
+import { getBlogPageCount, getLiveBlogPosts } from "@/lib/blog-posts";
 import { marketingPages } from "@/lib/marketing-pages";
 import { absoluteUrl, localizedPath } from "@/lib/seo";
 
@@ -23,7 +23,11 @@ const fixedPaths = [
 
 const contentUpdatedAt = new Date("2026-12-27T00:00:00.000Z");
 
+// Hourly, so scheduled articles join the sitemap on their date.
+export const revalidate = 3600;
+
 export default function sitemap(): MetadataRoute.Sitemap {
+  const blogPosts = getLiveBlogPosts();
   const paths = [
     ...fixedPaths,
     ...marketingPages
