@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { challengeRegister } from "./links";
+import { trackChallenge } from "./track";
 
 type Props = { ar: boolean };
 
@@ -57,7 +58,10 @@ function PriceGame({ ar }: Props) {
         }}
         className="mt-2 h-11 w-full accent-[#ffcf5c]"
       />
-      <button type="button" className={`${gold} mt-3 w-full`} onClick={() => setShown(true)}>
+      <button type="button" className={`${gold} mt-3 w-full`} onClick={() => {
+        setShown(true);
+        trackChallenge("game_price", { guess });
+      }}>
         {t("Reveal the answer", "اكشفوا السعر")}
       </button>
       <div aria-live="polite" className="mt-4 min-h-24">
@@ -67,7 +71,7 @@ function PriceGame({ ar }: Props) {
             <span className="text-[#cfeaf6]">
               {t("(25 + 10 + 40) plus 30% profit is about 100.", "(٢٥ + ١٠ + ٤٠) وفوقهم ٣٠٪ ربح = حوالي ١٠٠ جنيه.")}
             </span>
-            <a className="mt-2 flex min-h-11 items-center font-bold text-[#ffcf5c] underline underline-offset-4" href={challengeRegister}>
+            <a className="mt-2 flex min-h-11 items-center font-bold text-[#ffcf5c] underline underline-offset-4" href={challengeRegister} data-track="price_game">
               {t("Now put your own price in your own store", "حطوا سعركم في متجركم")}
             </a>
           </p>
@@ -101,7 +105,10 @@ function BoardGame({ ar }: Props) {
             key={s.en}
             type="button"
             aria-pressed={picked === i}
-            onClick={() => setPicked(i)}
+            onClick={() => {
+              setPicked(i);
+              trackChallenge("game_board", { square: s.en });
+            }}
             className={`${button} flex min-h-20 items-center justify-center rounded-2xl px-3 text-center ${
               picked === i ? "bg-[#47c8e0] text-[#04121f]" : "bg-white text-[#0a1c30] hover:bg-[#d7f4fa]"
             }`}
@@ -114,7 +121,7 @@ function BoardGame({ ar }: Props) {
         {card && (
           <div className="rounded-2xl border-2 border-dashed border-[#ffcf5c] p-4">
             <p className="text-lg font-bold">{t(card.tipEn, card.tipAr)}</p>
-            <a className="mt-2 inline-flex min-h-11 items-center font-bold text-[#ffcf5c] underline underline-offset-4" href={challengeRegister}>
+            <a className="mt-2 inline-flex min-h-11 items-center font-bold text-[#ffcf5c] underline underline-offset-4" href={challengeRegister} data-track="board_game">
               {t("Do it now in your own free store", "طبّقوها دلوقتي في متجركم المجاني")}
             </a>
           </div>

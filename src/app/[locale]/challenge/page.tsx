@@ -4,6 +4,7 @@ import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import JsonLd from "@/components/seo/JsonLd";
 import ChallengeGames from "@/components/challenge/ChallengeGames";
+import ChallengeTracking from "@/components/challenge/ChallengeTracking";
 import { challengeRegister } from "@/components/challenge/links";
 import type { AppLocale } from "@/i18n/routing";
 import { createBreadcrumbSchema, createPageMetadata, createWebPageSchema } from "@/lib/seo";
@@ -74,6 +75,7 @@ export default async function ChallengePage({ params }: { params: Promise<{ loca
         ]}
       />
       <Header />
+      <ChallengeTracking />
 
       <main className="bg-[radial-gradient(120%_40%_at_50%_0%,#17496e,#071a2e_55%,#040c17)] text-white">
         <section className="container pb-14 pt-14 text-center md:pt-24">
@@ -81,12 +83,12 @@ export default async function ChallengePage({ params }: { params: Promise<{ loca
           <h1 className="mx-auto mt-5 max-w-3xl text-balance bg-gradient-to-b from-[#fff3c4] via-[#ffcf5c] to-[#d99518] bg-clip-text py-2 text-5xl font-black leading-tight text-transparent sm:text-7xl">{title}</h1>
           <p className="mx-auto mt-3 max-w-xl text-lg text-[#cfeaf6] sm:text-2xl">{description}</p>
           <div className="mt-8 flex flex-col items-center gap-5">
-            <a className={`${cta} w-full max-w-sm`} href={challengeRegister}>{t("Create my store free", "اعملوا متجركم ببلاش")}</a>
+            <a className={`${cta} w-full max-w-sm`} href={challengeRegister} data-track="hero">{t("Create my store free", "اعملوا متجركم ببلاش")}</a>
             <a className="inline-flex min-h-11 items-center text-[#cfeaf6] underline underline-offset-4" href="#games">{t("Or play first", "أو العبوا الأول")}</a>
           </div>
         </section>
 
-        <section className="container pb-16" aria-labelledby="stages-title">
+        <section className="container pb-16" aria-labelledby="stages-title" data-section="stages">
           <h2 id="stages-title" className="text-center text-3xl font-black sm:text-4xl">{t("Three stages, three gifts", "٣ مراحل و٣ هدايا")}</h2>
           <ol className="mx-auto mt-10 grid max-w-5xl gap-6 md:grid-cols-3">
             {stages.map((s, i) => (
@@ -101,12 +103,12 @@ export default async function ChallengePage({ params }: { params: Promise<{ loca
           </ol>
         </section>
 
-        <section id="games" className="container scroll-mt-20 pb-16" aria-labelledby="games-title">
+        <section id="games" className="container scroll-mt-20 pb-16" aria-labelledby="games-title" data-section="games">
           <h2 id="games-title" className="mb-8 text-center text-3xl font-black sm:text-4xl">{t("Play before you join", "العبوا قبل ما تدخلوا")}</h2>
           <div className="mx-auto max-w-5xl"><ChallengeGames ar={ar} /></div>
         </section>
 
-        <section className="container pb-16" aria-labelledby="promise-title">
+        <section className="container pb-16" aria-labelledby="promise-title" data-section="promise">
           <h2 id="promise-title" className="text-center text-3xl font-black sm:text-4xl">{t("The fingerprint promise", "وعد البصمة")}</h2>
           <p className="mt-3 text-center text-[#cfeaf6]">{t("No two stores are alike. Yours carries your fingerprint.", "مفيش متجرين شبه بعض. متجر ببصمة صاحبه.")}</p>
           <ul className="mx-auto mt-8 grid max-w-5xl gap-4 sm:grid-cols-2 lg:grid-cols-4">
@@ -120,7 +122,7 @@ export default async function ChallengePage({ params }: { params: Promise<{ loca
           </ul>
         </section>
 
-        <section className="container pb-20" aria-labelledby="rules-title">
+        <section className="container pb-20" aria-labelledby="rules-title" data-section="rules">
           <div className="mx-auto max-w-3xl">
             <h2 id="rules-title" className="text-3xl font-black">{t("The rules, in plain words", "الشروط بكلام واضح")}</h2>
             <ul className="mt-6 list-disc space-y-3 ps-6 leading-relaxed text-[#e3f4fb]">
@@ -135,7 +137,7 @@ export default async function ChallengePage({ params }: { params: Promise<{ loca
               ))}
             </div>
             <div className="mt-12 text-center">
-              <a className={`${cta} w-full max-w-sm`} href={challengeRegister}>{t("Create my store free", "اعملوا متجركم ببلاش")}</a>
+              <a className={`${cta} w-full max-w-sm`} href={challengeRegister} data-track="bottom">{t("Create my store free", "اعملوا متجركم ببلاش")}</a>
             </div>
           </div>
         </section>
