@@ -18,3 +18,5 @@ _None yet._
 ## Shipped
 
 _None yet._
+
+- [2] `middleware.ts` at the repo root is ignored by Next (app is under `src/`): decide whether to move it to `src/middleware.ts` (turns on canonical-host, trailing-slash and locale handling; test every route) or delete it.

@@ -8,6 +8,16 @@ const nextConfig: NextConfig = {
     formats: ["image/avif", "image/webp"],
     minimumCacheTTL: 2592000,
   },
+  async redirects() {
+    // The TikTok bio link points at the home page and can only be edited in the phone app, so send its visitors to the running
+    // challenge ("tiltok" is the typo it was first saved with). Remove after the challenge closes on 2027-01-31.
+    return ["/", "/ar", "/en"].map((source) => ({
+      source,
+      has: [{ type: "query" as const, key: "utm_source", value: "ti[kl]tok" }],
+      destination: "/ar/challenge?utm_source=tiktok&utm_medium=bio&utm_campaign=fingerprint&utm_content=tt-bio",
+      permanent: false,
+    }));
+  },
   async headers() {
     return [
       {
